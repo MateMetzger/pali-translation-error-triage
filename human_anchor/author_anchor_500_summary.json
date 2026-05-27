@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-05-23T04:02:35.273424",
+  "seed": 20260523,
+  "source_population_items": 3000,
+  "selected_items": 500,
+  "group_counts": {
+    "strong_gemba_low_panel_valid": 70,
+    "strong_gemba_high_panel_major": 80,
+    "outside_strong_gemba_top20_panel_error": 100,
+    "high_novelty_low_strong_gemba": 50,
+    "random_stratified_controls": 50,
+    "strong_peer_gemba_disagreement": 80,
+    "strong_gemba_high_panel_valid_or_minor": 70
+  },
+  "model_counts": {
+    "grok": 158,
+    "qwen": 185,
+    "deepseek": 157
+  },
+  "panel_label_counts": {
+    "VALID": 213,
+    "MAJOR": 117,
+    "MINOR": 170
+  },
+  "novelty_band_counts": {
+    "middle": 88,
+    "high": 308,
+    "low": 104
+  },
+  "risk_stratum_counts": {
+    "medium": 77,
+    "high": 87,
+    "upper_mid_20_40": 65,
+    "low": 53,
+    "very_high": 177,
+    "lower_mid_60_80": 41
+  },
+  "strong_gemba_top20_count": 193,
+  "peer_gemba_top20_count": 251,
+  "strong_peer_top20_disagreement_count": 122
+}

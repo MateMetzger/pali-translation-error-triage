@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "created_at": "2026-05-23T11:17:41.669567",
+    "input": "tier2_metrics/peer_gemba_metrics_3000.csv",
+    "records": 3000
+  },
+  "models": {
+    "deepseek": {
+      "n": 987,
+      "label_counts": {
+        "major": 31,
+        "minor": 55,
+        "valid": 901,
+        "error_total": 86
+      },
+      "group_means": {
+        "major": {
+          "n": 31,
+          "mean_gemba_score": 73.33333333333334,
+          "mean_min_score": 61.516129032258064,
+          "mean_score_range": 23.096774193548388
+        },
+        "minor": {
+          "n": 55,
+          "mean_gemba_score": 82.32727272727273,
+          "mean_min_score": 73.9090909090909,
+          "mean_score_range": 16.072727272727274
+        },
+        "valid": {
+          "n": 901,
+          "mean_gemba_score": 90.16241213466517,
+          "mean_min_score": 84.03440621531631,
+          "mean_score_range": 10.625971143174251
+        }
+      },
+      "auc": {
+        "gemba_mean_risk": {
+          "major_vs_nonmajor": 0.8536239708462681,
+          "error_vs_valid": 0.794382210980048,
+          "major_vs_valid": 0.8644695857649207,
+          "major_vs_minor": 0.6759530791788856
+        },
+        "gemba_min_score_risk": {
+          "major_vs_nonmajor": 0.8620259144283979,
+          "error_vs_valid": 0.7697390496347727,
+          "major_vs_valid": 0.8713436683255165,
+          "major_vs_minor": 0.7093841642228739
+        },
+        "gemba_score_range": {
+          "major_vs_nonmajor": 0.8406330139020111,
+          "error_vs_valid": 0.7327904395632759,
+          "major_vs_valid": 0.8486627761268841,
+          "major_vs_minor": 0.7090909090909091
+        }
+      },
+      "within_model_budget": [
+        {
+          "selected_n": 50,
+          "selected_share": 0.05065856129685917,
+          "major_caught": 12,
+          "minor_caught": 11,
+          "error_caught": 23,
+          "major_recall": 0.3870967741935484,
+          "minor_recall": 0.2,
+          "error_recall": 0.26744186046511625,
+          "major_precision": 0.24,
+          "error_precision": 0.46,
+          "metric": "gemba_mean_risk",
+          "budget": 0.05
+        },
+        {
+          "selected_n": 99,
+          "selected_share": 0.10030395136778116,
+          "major_caught": 20,
+          "minor_caught": 21,
+          "error_caught": 41,
+          "major_recall": 0.6451612903225806,
+          "minor_recall": 0.38181818181818183,
+          "error_recall": 0.47674418604651164,
+          "major_precision": 0.20202020202020202,
+          "error_precision": 0.41414141414141414,
+          "metric": "gemba_mean_risk",
+          "budget": 0.1
+        },
+        {
+          "selected_n": 198,
+          "selected_share": 0.2006079027355623,
+          "major_caught": 25,
+          "minor_caught": 30,
+          "error_caught": 55,
+          "major_recall": 0.8064516129032258,
+          "minor_recall": 0.5454545454545454,
+          "error_recall": 0.6395348837209303,
+          "major_precision": 0.12626262626262627,
+          "error_precision": 0.2777777777777778,
+          "metric": "gemba_mean_risk",
+          "budget": 0.2
+        }
+      ],
+      "global_budget": [
+        {
+          "selected_n": 20,
+          "selected_share": 0.020263424518743668,
+          "major_caught": 7,
+          "minor_caught": 4,
+          "error_caught": 11,
+          "major_recall": 0.22580645161290322,
+          "minor_recall": 0.07272727272727272,
+          "error_recall": 0.12790697674418605,
+          "major_precision": 0.35,
+          "error_precision": 0.55,
+          "metric": "gemba_mean_risk",
+          "budget": 0.05,
+          "global_selected_n": 150
+        },
+        {
+          "selected_n": 77,
+          "selected_share": 0.07801418439716312,
+          "major_caught": 18,
+          "minor_caught": 16,
+          "error_caught": 34,
+          "major_recall": 0.5806451612903226,
+          "minor_recall": 0.2909090909090909,
+          "error_recall": 0.3953488372093023,
+          "major_precision": 0.23376623376623376,
+          "error_precision": 0.44155844155844154,
+          "metric": "gemba_mean_risk",
+          "budget": 0.1,
+          "global_selected_n": 300
+        },
+        {
+          "selected_n": 179,
+          "selected_share": 0.18135764944275581,
+          "major_caught": 24,
+          "minor_caught": 28,
+          "error_caught": 52,
+          "major_recall": 0.7741935483870968,
+          "minor_recall": 0.509090909090909,
+          "error_recall": 0.6046511627906976,
+          "major_precision": 0.1340782122905028,
+          "error_precision": 0.2905027932960894,
+          "metric": "gemba_mean_risk",
+          "budget": 0.2,
+          "global_selected_n": 600
+        }
+      ],
+      "low_score_thresholds": [
+        {
+          "selected_n": 34,
+          "selected_share": 0.034447821681864235,
+          "major_caught": 9,
+          "minor_caught": 6,
+          "error_caught": 15,
+          "major_recall": 0.2903225806451613,
+          "minor_recall": 0.10909090909090909,
+          "error_recall": 0.1744186046511628,
+          "major_precision": 0.2647058823529412,
+          "error_precision": 0.4411764705882353,
+          "threshold": 50
+        },
+        {
+          "selected_n": 45,
+          "selected_share": 0.04559270516717325,
+          "major_caught": 13,
+          "minor_caught": 9,
+          "error_caught": 22,
+          "major_recall": 0.41935483870967744,
+          "minor_recall": 0.16363636363636364,
+          "error_recall": 0.2558139534883721,
+          "major_precision": 0.28888888888888886,
+          "error_precision": 0.4888888888888889,
+          "threshold": 60
+        },
+        {
+          "selected_n": 113,
+          "selected_share": 0.11448834853090173,
+          "major_caught": 23,
+          "minor_caught": 21,
+          "error_caught": 44,
+          "major_recall": 0.7419354838709677,
+          "minor_recall": 0.38181818181818183,
+          "error_recall": 0.5116279069767442,
+          "major_precision": 0.20353982300884957,
+          "error_precision": 0.3893805309734513,
+          "threshold": 70
+        },
+        {
+          "selected_n": 136,
+          "selected_share": 0.13779128672745694,
+          "major_caught": 24,
+          "minor_caught": 24,
+          "error_caught": 48,
+          "major_recall": 0.7741935483870968,
+          "minor_recall": 0.43636363636363634,
+          "error_recall": 0.5581395348837209,
+          "major_precision": 0.17647058823529413,
+          "error_precision": 0.35294117647058826,
+          "threshold": 80
+        }
+      ]
+    },
+    "grok": {
+      "n": 983,
+      "label_counts": {
+        "major": 57,
+        "minor": 111,
+        "valid": 815,
+        "error_total": 168
+      },
+      "group_means": {
+        "major": {
+          "n": 57,
+          "mean_gemba_score": 62.14619883040936,
+          "mean_min_score": 49.03508771929825,
+          "mean_score_range": 24.473684210526315
+        },
+        "minor": {
+          "n": 111,
+          "mean_gemba_score": 84.05105105105105,
+          "mean_min_score": 76.04504504504504,
+          "mean_score_range": 14.873873873873874
+        },
+        "valid": {
+          "n": 815,
+          "mean_gemba_score": 92.35664621676892,
+          "mean_min_score": 88.83926380368098,
+          "mean_score_range": 5.942331288343558
+        }
+      },
+      "auc": {
+        "gemba_mean_risk": {
+          "major_vs_nonmajor": 0.8656833769087947,
+          "error_vs_valid": 0.7918602103418054,
+          "major_vs_valid": 0.8842643418361855,
+          "major_vs_minor": 0.7292555713608345
+        },
+        "gemba_min_score_risk": {
+          "major_vs_nonmajor": 0.855130536925467,
+          "error_vs_valid": 0.7728016359918201,
+          "major_vs_valid": 0.8716715100635023,
+          "major_vs_minor": 0.7336810494705232
+        },
+        "gemba_score_range": {
+          "major_vs_nonmajor": 0.7921261035959228,
+          "error_vs_valid": 0.7191243061641834,
+          "major_vs_valid": 0.809697556775374,
+          "major_vs_minor": 0.6631104788999526
+        }
+      },
+      "within_model_budget": [
+        {
+          "selected_n": 50,
+          "selected_share": 0.0508646998982706,
+          "major_caught": 26,
+          "minor_caught": 15,
+          "error_caught": 41,
+          "major_recall": 0.45614035087719296,
+          "minor_recall": 0.13513513513513514,
+          "error_recall": 0.24404761904761904,
+          "major_precision": 0.52,
+          "error_precision": 0.82,
+          "metric": "gemba_mean_risk",
+          "budget": 0.05
+        },
+        {
+          "selected_n": 99,
+          "selected_share": 0.10071210579857579,
+          "major_caught": 34,
+          "minor_caught": 24,
+          "error_caught": 58,
+          "major_recall": 0.5964912280701754,
+          "minor_recall": 0.21621621621621623,
+          "error_recall": 0.34523809523809523,
+          "major_precision": 0.3434343434343434,
+          "error_precision": 0.5858585858585859,
+          "metric": "gemba_mean_risk",
+          "budget": 0.1
+        },
+        {
+          "selected_n": 197,
+          "selected_share": 0.20040691759918616,
+          "major_caught": 41,
+          "minor_caught": 53,
+          "error_caught": 94,
+          "major_recall": 0.7192982456140351,
+          "minor_recall": 0.4774774774774775,
+          "error_recall": 0.5595238095238095,
+          "major_precision": 0.20812182741116753,
+          "error_precision": 0.47715736040609136,
+          "metric": "gemba_mean_risk",
+          "budget": 0.2
+        }
+      ],
+      "global_budget": [
+        {
+          "selected_n": 49,
+          "selected_share": 0.04984740590030519,
+          "major_caught": 26,
+          "minor_caught": 15,
+          "error_caught": 41,
+          "major_recall": 0.45614035087719296,
+          "minor_recall": 0.13513513513513514,
+          "error_recall": 0.24404761904761904,
+          "major_precision": 0.5306122448979592,
+          "error_precision": 0.8367346938775511,
+          "metric": "gemba_mean_risk",
+          "budget": 0.05,
+          "global_selected_n": 150
+        },
+        {
+          "selected_n": 85,
+          "selected_share": 0.08646998982706001,
+          "major_caught": 32,
+          "minor_caught": 21,
+          "error_caught": 53,
+          "major_recall": 0.5614035087719298,
+          "minor_recall": 0.1891891891891892,
+          "error_recall": 0.31547619047619047,
+          "major_precision": 0.3764705882352941,
+          "error_precision": 0.6235294117647059,
+          "metric": "gemba_mean_risk",
+          "budget": 0.1,
+          "global_selected_n": 300
+        },
+        {
+          "selected_n": 164,
+          "selected_share": 0.16683621566632756,
+          "major_caught": 38,
+          "minor_caught": 42,
+          "error_caught": 80,
+          "major_recall": 0.6666666666666666,
+          "minor_recall": 0.3783783783783784,
+          "error_recall": 0.47619047619047616,
+          "major_precision": 0.23170731707317074,
+          "error_precision": 0.4878048780487805,
+          "metric": "gemba_mean_risk",
+          "budget": 0.2,
+          "global_selected_n": 600
+        }
+      ],
+      "low_score_thresholds": [
+        {
+          "selected_n": 69,
+          "selected_share": 0.07019328585961343,
+          "major_caught": 28,
+          "minor_caught": 17,
+          "error_caught": 45,
+          "major_recall": 0.49122807017543857,
+          "minor_recall": 0.15315315315315314,
+          "error_recall": 0.26785714285714285,
+          "major_precision": 0.4057971014492754,
+          "error_precision": 0.6521739130434783,
+          "threshold": 50
+        },
+        {
+          "selected_n": 85,
+          "selected_share": 0.08646998982706001,
+          "major_caught": 30,
+          "minor_caught": 20,
+          "error_caught": 50,
+          "major_recall": 0.5263157894736842,
+          "minor_recall": 0.18018018018018017,
+          "error_recall": 0.2976190476190476,
+          "major_precision": 0.35294117647058826,
+          "error_precision": 0.5882352941176471,
+          "threshold": 60
+        },
+        {
+          "selected_n": 95,
+          "selected_share": 0.09664292980671414,
+          "major_caught": 33,
+          "minor_caught": 24,
+          "error_caught": 57,
+          "major_recall": 0.5789473684210527,
+          "minor_recall": 0.21621621621621623,
+          "error_recall": 0.3392857142857143,
+          "major_precision": 0.3473684210526316,
+          "error_precision": 0.6,
+          "threshold": 70
+        },
+        {
+          "selected_n": 126,
+          "selected_share": 0.12817904374364192,
+          "major_caught": 37,
+          "minor_caught": 28,
+          "error_caught": 65,
+          "major_recall": 0.6491228070175439,
+          "minor_recall": 0.25225225225225223,
+          "error_recall": 0.3869047619047619,
+          "major_precision": 0.29365079365079366,
+          "error_precision": 0.5158730158730159,
+          "threshold": 80
+        }
+      ]
+    },
+    "qwen": {
+      "n": 1030,
+      "label_counts": {
+        "major": 119,
+        "minor": 171,
+        "valid": 740,
+        "error_total": 290
+      },
+      "group_means": {
+        "major": {
+          "n": 119,
+          "mean_gemba_score": 65.86274509803921,
+          "mean_min_score": 46.63025210084034,
+          "mean_score_range": 34.39495798319328
+        },
+        "minor": {
+          "n": 171,
+          "mean_gemba_score": 83.69005847953217,
+          "mean_min_score": 74.18713450292398,
+          "mean_score_range": 16.976608187134502
+        },
+        "valid": {
+          "n": 740,
+          "mean_gemba_score": 90.61036036036036,
+          "mean_min_score": 84.73648648648648,
+          "mean_score_range": 10.07027027027027
+        }
+      },
+      "auc": {
+        "gemba_mean_risk": {
+          "major_vs_nonmajor": 0.9099013919508527,
+          "error_vs_valid": 0.8286439888164026,
+          "major_vs_valid": 0.9359868271632977,
+          "major_vs_minor": 0.7970170524350091
+        },
+        "gemba_min_score_risk": {
+          "major_vs_nonmajor": 0.8703198073960648,
+          "error_vs_valid": 0.7702795899347623,
+          "major_vs_valid": 0.8939302748126278,
+          "major_vs_minor": 0.7681458548331613
+        },
+        "gemba_score_range": {
+          "major_vs_nonmajor": 0.828851848093793,
+          "error_vs_valid": 0.704398881640261,
+          "major_vs_valid": 0.8481262775380423,
+          "major_vs_minor": 0.7454420364637083
+        }
+      },
+      "within_model_budget": [
+        {
+          "selected_n": 52,
+          "selected_share": 0.05048543689320388,
+          "major_caught": 41,
+          "minor_caught": 7,
+          "error_caught": 48,
+          "major_recall": 0.3445378151260504,
+          "minor_recall": 0.04093567251461988,
+          "error_recall": 0.16551724137931034,
+          "major_precision": 0.7884615384615384,
+          "error_precision": 0.9230769230769231,
+          "metric": "gemba_mean_risk",
+          "budget": 0.05
+        },
+        {
+          "selected_n": 103,
+          "selected_share": 0.1,
+          "major_caught": 64,
+          "minor_caught": 25,
+          "error_caught": 89,
+          "major_recall": 0.5378151260504201,
+          "minor_recall": 0.14619883040935672,
+          "error_recall": 0.30689655172413793,
+          "major_precision": 0.6213592233009708,
+          "error_precision": 0.8640776699029126,
+          "metric": "gemba_mean_risk",
+          "budget": 0.1
+        },
+        {
+          "selected_n": 206,
+          "selected_share": 0.2,
+          "major_caught": 93,
+          "minor_caught": 60,
+          "error_caught": 153,
+          "major_recall": 0.7815126050420168,
+          "minor_recall": 0.3508771929824561,
+          "error_recall": 0.5275862068965518,
+          "major_precision": 0.45145631067961167,
+          "error_precision": 0.7427184466019418,
+          "metric": "gemba_mean_risk",
+          "budget": 0.2
+        }
+      ],
+      "global_budget": [
+        {
+          "selected_n": 81,
+          "selected_share": 0.07864077669902912,
+          "major_caught": 57,
+          "minor_caught": 17,
+          "error_caught": 74,
+          "major_recall": 0.4789915966386555,
+          "minor_recall": 0.09941520467836257,
+          "error_recall": 0.25517241379310346,
+          "major_precision": 0.7037037037037037,
+          "error_precision": 0.9135802469135802,
+          "metric": "gemba_mean_risk",
+          "budget": 0.05,
+          "global_selected_n": 150
+        },
+        {
+          "selected_n": 138,
+          "selected_share": 0.13398058252427184,
+          "major_caught": 77,
+          "minor_caught": 34,
+          "error_caught": 111,
+          "major_recall": 0.6470588235294118,
+          "minor_recall": 0.19883040935672514,
+          "error_recall": 0.38275862068965516,
+          "major_precision": 0.5579710144927537,
+          "error_precision": 0.8043478260869565,
+          "metric": "gemba_mean_risk",
+          "budget": 0.1,
+          "global_selected_n": 300
+        },
+        {
+          "selected_n": 257,
+          "selected_share": 0.24951456310679612,
+          "major_caught": 102,
+          "minor_caught": 74,
+          "error_caught": 176,
+          "major_recall": 0.8571428571428571,
+          "minor_recall": 0.4327485380116959,
+          "error_recall": 0.6068965517241379,
+          "major_precision": 0.3968871595330739,
+          "error_precision": 0.6848249027237354,
+          "metric": "gemba_mean_risk",
+          "budget": 0.2,
+          "global_selected_n": 600
+        }
+      ],
+      "low_score_thresholds": [
+        {
+          "selected_n": 90,
+          "selected_share": 0.08737864077669903,
+          "major_caught": 58,
+          "minor_caught": 20,
+          "error_caught": 78,
+          "major_recall": 0.48739495798319327,
+          "minor_recall": 0.11695906432748537,
+          "error_recall": 0.2689655172413793,
+          "major_precision": 0.6444444444444445,
+          "error_precision": 0.8666666666666667,
+          "threshold": 50
+        },
+        {
+          "selected_n": 105,
+          "selected_share": 0.10194174757281553,
+          "major_caught": 65,
+          "minor_caught": 25,
+          "error_caught": 90,
+          "major_recall": 0.5462184873949579,
+          "minor_recall": 0.14619883040935672,
+          "error_recall": 0.3103448275862069,
+          "major_precision": 0.6190476190476191,
+          "error_precision": 0.8571428571428571,
+          "threshold": 60
+        },
+        {
+          "selected_n": 179,
+          "selected_share": 0.17378640776699028,
+          "major_caught": 87,
+          "minor_caught": 49,
+          "error_caught": 136,
+          "major_recall": 0.7310924369747899,
+          "minor_recall": 0.28654970760233917,
+          "error_recall": 0.4689655172413793,
+          "major_precision": 0.4860335195530726,
+          "error_precision": 0.7597765363128491,
+          "threshold": 70
+        },
+        {
+          "selected_n": 201,
+          "selected_share": 0.19514563106796118,
+          "major_caught": 93,
+          "minor_caught": 54,
+          "error_caught": 147,
+          "major_recall": 0.7815126050420168,
+          "minor_recall": 0.3157894736842105,
+          "error_recall": 0.506896551724138,
+          "major_precision": 0.4626865671641791,
+          "error_precision": 0.7313432835820896,
+          "threshold": 80
+        }
+      ]
+    }
+  }
+}

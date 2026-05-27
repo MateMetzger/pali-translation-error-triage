@@ -1,0 +1,300 @@
+{
+  "created_at": "2026-05-27T11:19:59.708730",
+  "source_file": "calibration_set/judge_outputs/calibration_sample_3000_judged.json",
+  "items": 3000,
+  "judge_models": [
+    "openai/gpt-5.5",
+    "google/gemini-3.1-pro-preview",
+    "anthropic/claude-sonnet-4.6"
+  ],
+  "completed_calls": 9000,
+  "expected_calls": 9000,
+  "completed_full_items": 3000,
+  "partial_items": 0,
+  "schema_issues": 0,
+  "by_model": {
+    "openai/gpt-5.5": {
+      "completed_calls": 3000,
+      "labels": {
+        "ERROR": 639,
+        "VALID_VARIATION": 2361
+      },
+      "severities": {
+        "MAJOR": 207,
+        "NONE": 2361,
+        "MINOR": 432
+      },
+      "top_error_categories": [
+        [
+          "WRONG_RELATION_OR_LOGIC",
+          247
+        ],
+        [
+          "DOCTRINAL_TERM_ERROR",
+          193
+        ],
+        [
+          "OTHER",
+          190
+        ],
+        [
+          "AGENT_OR_ROLE_ERROR",
+          116
+        ],
+        [
+          "GRAMMAR_OR_FLUENCY_PROBLEM",
+          113
+        ],
+        [
+          "OMISSION_OR_TRUNCATION",
+          85
+        ],
+        [
+          "NEGATION_OR_POLARITY_ERROR",
+          43
+        ],
+        [
+          "ADDITION_OR_HALLUCINATION",
+          25
+        ],
+        [
+          "LIST_OR_NUMBER_ERROR",
+          25
+        ],
+        [
+          "SOURCE_COPY_OR_UNTRANSLATED_PALI",
+          18
+        ],
+        [
+          "UNRESOLVED_SOURCE_ELLIPSIS",
+          6
+        ],
+        [
+          "OVERLY_FREE_PARAPHRASE",
+          4
+        ]
+      ],
+      "empty_rationales": 0
+    },
+    "google/gemini-3.1-pro-preview": {
+      "completed_calls": 3000,
+      "labels": {
+        "ERROR": 703,
+        "VALID_VARIATION": 2297
+      },
+      "severities": {
+        "MAJOR": 243,
+        "MINOR": 460,
+        "NONE": 2297
+      },
+      "top_error_categories": [
+        [
+          "WRONG_RELATION_OR_LOGIC",
+          233
+        ],
+        [
+          "OMISSION_OR_TRUNCATION",
+          164
+        ],
+        [
+          "OTHER",
+          144
+        ],
+        [
+          "AGENT_OR_ROLE_ERROR",
+          114
+        ],
+        [
+          "DOCTRINAL_TERM_ERROR",
+          88
+        ],
+        [
+          "SOURCE_COPY_OR_UNTRANSLATED_PALI",
+          85
+        ],
+        [
+          "UNRESOLVED_SOURCE_ELLIPSIS",
+          82
+        ],
+        [
+          "GRAMMAR_OR_FLUENCY_PROBLEM",
+          77
+        ],
+        [
+          "NEGATION_OR_POLARITY_ERROR",
+          32
+        ],
+        [
+          "ADDITION_OR_HALLUCINATION",
+          30
+        ],
+        [
+          "LIST_OR_NUMBER_ERROR",
+          15
+        ],
+        [
+          "OVERLY_FREE_PARAPHRASE",
+          8
+        ]
+      ],
+      "empty_rationales": 3
+    },
+    "anthropic/claude-sonnet-4.6": {
+      "completed_calls": 3000,
+      "labels": {
+        "ERROR": 473,
+        "VALID_VARIATION": 2527
+      },
+      "severities": {
+        "MAJOR": 198,
+        "NONE": 2527,
+        "MINOR": 275
+      },
+      "top_error_categories": [
+        [
+          "DOCTRINAL_TERM_ERROR",
+          201
+        ],
+        [
+          "OTHER",
+          119
+        ],
+        [
+          "OMISSION_OR_TRUNCATION",
+          108
+        ],
+        [
+          "AGENT_OR_ROLE_ERROR",
+          95
+        ],
+        [
+          "WRONG_RELATION_OR_LOGIC",
+          86
+        ],
+        [
+          "NEGATION_OR_POLARITY_ERROR",
+          61
+        ],
+        [
+          "ADDITION_OR_HALLUCINATION",
+          34
+        ],
+        [
+          "OVERLY_FREE_PARAPHRASE",
+          24
+        ],
+        [
+          "LIST_OR_NUMBER_ERROR",
+          24
+        ],
+        [
+          "GRAMMAR_OR_FLUENCY_PROBLEM",
+          21
+        ],
+        [
+          "SOURCE_COPY_OR_UNTRANSLATED_PALI",
+          16
+        ],
+        [
+          "UNRESOLVED_SOURCE_ELLIPSIS",
+          1
+        ]
+      ],
+      "empty_rationales": 33
+    }
+  },
+  "panel": {
+    "labels": {
+      "ERROR": 544,
+      "VALID_VARIATION": 2456
+    },
+    "severities": {
+      "MAJOR": 207,
+      "NONE": 2456,
+      "MINOR": 337
+    },
+    "agreement": {
+      "unanimous_primary": 2439,
+      "unanimous_severity": 2313,
+      "split_primary": 561,
+      "split_severity": 687,
+      "severity_disagreement": 687
+    },
+    "top_error_categories": [
+      [
+        "WRONG_RELATION_OR_LOGIC",
+        566
+      ],
+      [
+        "DOCTRINAL_TERM_ERROR",
+        482
+      ],
+      [
+        "OTHER",
+        453
+      ],
+      [
+        "OMISSION_OR_TRUNCATION",
+        357
+      ],
+      [
+        "AGENT_OR_ROLE_ERROR",
+        325
+      ],
+      [
+        "GRAMMAR_OR_FLUENCY_PROBLEM",
+        211
+      ],
+      [
+        "NEGATION_OR_POLARITY_ERROR",
+        136
+      ],
+      [
+        "SOURCE_COPY_OR_UNTRANSLATED_PALI",
+        119
+      ],
+      [
+        "ADDITION_OR_HALLUCINATION",
+        89
+      ],
+      [
+        "UNRESOLVED_SOURCE_ELLIPSIS",
+        89
+      ],
+      [
+        "LIST_OR_NUMBER_ERROR",
+        64
+      ],
+      [
+        "OVERLY_FREE_PARAPHRASE",
+        36
+      ]
+    ]
+  },
+  "usage_by_model": {
+    "openai/gpt-5.5": {
+      "total_prompt_tokens": 3241097,
+      "total_completion_tokens": 383121,
+      "total_reasoning_tokens": 0,
+      "total_tokens": 3624218,
+      "total_cost": 27.69911500000002,
+      "calls": 3000
+    },
+    "google/gemini-3.1-pro-preview": {
+      "total_prompt_tokens": 3381470,
+      "total_completion_tokens": 1476738,
+      "total_reasoning_tokens": 1200505,
+      "total_tokens": 4858208,
+      "total_cost": 24.48379599999998,
+      "calls": 3000
+    },
+    "anthropic/claude-sonnet-4.6": {
+      "total_prompt_tokens": 3921536,
+      "total_completion_tokens": 922116,
+      "total_reasoning_tokens": 0,
+      "total_tokens": 4843652,
+      "total_cost": 25.596347999999995,
+      "calls": 3000
+    }
+  }
+}

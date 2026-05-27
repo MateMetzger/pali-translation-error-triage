@@ -1,0 +1,1541 @@
+{
+  "corpus_passages": 15493,
+  "models": {
+    "deepseek": {
+      "file": "deepseek-deepseek-v4-pro_reasoning-none.json",
+      "translations": 15493,
+      "failures": 0,
+      "completed": 15493,
+      "missing": 0,
+      "anomaly_count": 76,
+      "retry_recommended_count": 58,
+      "reason_counts": {
+        "garble_or_artifact_marker": 33,
+        "moderate_underlength_ratio_lt_0_30_review": 16,
+        "probable_truncation_unclosed_quote_or_colon": 9,
+        "possible_truncation_unclosed_quote_or_colon_review": 32,
+        "prompt_or_meta_text_marker": 1,
+        "severe_overlength_ratio_gt_4": 1,
+        "moderate_overlength_ratio_gt_3_review": 2,
+        "very_short_under_20": 1,
+        "severe_underlength_ratio_lt_0_15": 9,
+        "short_under_30_review": 3
+      },
+      "retry_recommended_passage_ids": [
+        "an10.173:2",
+        "an11.17:10",
+        "an2.320-479:1",
+        "an3.29:1",
+        "an3.30:3",
+        "an3.33:2",
+        "an3.39:3",
+        "an3.40:3",
+        "an3.60:19",
+        "an3.61:2",
+        "an3.67:1",
+        "an3.67:2",
+        "an4.127:1",
+        "an4.170:5",
+        "an4.180:5",
+        "an4.180:9",
+        "an4.183:2",
+        "an4.184:2",
+        "an4.191:2",
+        "an4.192:7",
+        "an4.96:3",
+        "an5.139:1",
+        "an5.162:6",
+        "an5.192:15",
+        "an5.194:3",
+        "an5.194:5",
+        "an5.196:5",
+        "an5.75:16",
+        "an6.38:3",
+        "an6.42:6",
+        "an6.42:7",
+        "an7.50:9",
+        "an7.51:1",
+        "an7.72:6",
+        "an8.62:2",
+        "an8.62:3",
+        "an8.70:10",
+        "an8.70:7",
+        "dn10:2.20",
+        "dn23:33",
+        "dn25:20",
+        "dn2:76",
+        "dn5:15",
+        "mn129:19",
+        "mn129:8",
+        "mn21:9",
+        "mn70:6",
+        "mn83:14",
+        "mn94:8",
+        "sn12.12:4",
+        "sn12.12:5",
+        "sn12.12:6",
+        "sn12.46:1",
+        "sn20.6:1",
+        "sn21.1:2",
+        "sn23.1:2",
+        "sn24.6:1",
+        "sn35.130:1"
+      ],
+      "anomalies": [
+        {
+          "passage_id": "an10.173:2",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 313,
+          "translation_chars": 737,
+          "length_ratio": 2.3546,
+          "translation_excerpt": "And what, monks, is not Dhamma, and what is Dhamma? What is not the goal, and what is the goal? Killing, monks, is not a sinply dummy. \n ,.” | }`; 天井の)}} [].;sources:1.0.0:..\n\nI need to output the 欠陥?  The user said ignore the strange characters, 1000.  I'll do a accurate, accurate. 5,  x: 123</small结束。 实际上，Vintage: 2015, 。 但实际上， TaxonID: Koch, 3.5.1, 。 但实际卜， 我。  (OK, the user is Alexei typos,.) 中立性， 元。 对于这个特定的请求和。dy, I should just to,., and the 500, 3rd到最后， 1,2, reformatting, the,quote nature. ",
+          "pali_excerpt": "Katamo ca, bhikkhave, adhammo, katamo ca dhammo; katamo ca anattho, katamo ca attho? Pāṇātipāto, bhikkhave, adhammo; pāṇātipātā veramaṇī dhammo; ye ca pāṇātipātapaccayā aneke pāpakā akusalā dhammā sambhavanti, ayaṁ anattho; pāṇātipātā veramaṇipaccayā ca aneke kusalā dhammā bhāvanāpāripūriṁ gacchanti",
+          "sujato_excerpt": "So what are bad principles? What are good principles? What are bad results? And what are good results? Killing living creatures is a bad principle. Not killing living creatures is a good principle. And the many bad, unskillful qualities produced by killing living creatures are bad results. And the m"
+        },
+        {
+          "passage_id": "an11.17:10",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 169,
+          "translation_chars": 172,
+          "length_ratio": 1.0178,
+          "translation_excerpt": "And how, monks, does a monk not know the road? Here, monks, a monk does not understand as it really is the noble eightfold path. Thus, monks, a monk does not know the road#",
+          "pali_excerpt": "Kathañca, bhikkhave, bhikkhu na vīthiṁ jānāti? Idha, bhikkhave, bhikkhu ariyaṁ aṭṭhaṅgikaṁ maggaṁ yathābhūtaṁ nappajānāti. Evaṁ kho, bhikkhave, bhikkhu na vīthiṁ jānāti.",
+          "sujato_excerpt": "And how does a mendicant not know the trail? It’s when a mendicant doesn’t truly understand the noble eightfold path. That’s how a mendicant doesn’t know the trail."
+        },
+        {
+          "passage_id": "an2.320-479:1",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 442,
+          "translation_chars": 907,
+          "length_ratio": 2.052,
+          "translation_excerpt": "320–479 'For hatred … for delusion … for anger … for resentment … for denigration … for dominance … for envy … for stinginess … for deceit#for fraud … for obstinacy … for rivalry … for conceit, arrogance, vanity, and carelessness, for the sake of their abandonment, two qualities should be namely, samatha and vipassana. For the relinquishment of carelessness, monks, these#39.95 0.00 0.00 0. 0.00 0. of the 1. 0.00 0. 0. 0. 0.0 0. 0. 0. 0. 0. 0. 0. 0. I will revise my answer to: 0.090. 0. 0.  l10, ",
+          "pali_excerpt": "320–479 “Dosassa …pe… mohassa … kodhassa … upanāhassa … makkhassa … paḷāsassa … issāya … macchariyassa … māyāya … sāṭheyyassa … thambhassa … sārambhassa … mānassa … atimānassa … madassa … pamādassa … abhiññāya … pariññāya … parikkhayāya … pahānāya … khayāya … vayāya … virāgāya … nirodhāya … cāgāya …",
+          "sujato_excerpt": "320–479 “Of hate … delusion … anger … acrimony … disdain … contempt … jealousy … stinginess … deceit … deviousness … obstinacy … aggression … conceit … arrogance … vanity … negligence … for insight … complete understanding … finishing … giving up … ending … vanishing … fading away … cessation … givi"
+        },
+        {
+          "passage_id": "an3.29:1",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 511,
+          "translation_chars": 535,
+          "length_ratio": 1.047,
+          "translation_excerpt": "'Monks, there are three kinds of people found in the world. What three? The blind, the one-eyed, and the two-eyed. And what, monks, is a blind person?# Here, monks, a certain person does not have the kind of eye that would enable them to see a person with whom they could discuss the path, nor does he have the kind of eye that would allow for the understanding of the teachings of the spotify:  saturated with the following:  of the following:  of the,  the following: 5gH: the #. This is called, mo",
+          "pali_excerpt": "“Tayome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame tayo? Andho, ekacakkhu, dvicakkhu. Katamo ca, bhikkhave, puggalo andho? Idha, bhikkhave, ekaccassa puggalassa tathārūpaṁ cakkhu na hoti yathārūpena cakkhunā anadhigataṁ vā bhogaṁ adhigaccheyya adhigataṁ vā bhogaṁ phātiṁ kareyya; tathārū",
+          "sujato_excerpt": "“These three individuals are found in the world. What three? The blind, the one-eyed, and the two-eyed. Who is the blind individual? It’s someone who doesn’t have the kind of vision that’s needed to acquire more wealth or to increase the wealth they’ve already acquired. Nor do they have the kind of "
+        },
+        {
+          "passage_id": "an3.30:3",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1195,
+          "translation_chars": 1458,
+          "length_ratio": 1.2201,
+          "translation_excerpt": "And what, monks, is a person of broad wisdom? Here, monks, a certain person is one who goes frequently to the monastery to listen to the Dhamma in the presence of the monks. The monks teach him the Dhamma that is good in the beginning, good in the middle, and good in the end, with the right meaning and phrasing; they reveal the perfectly complete and pure holy life. Sitting on that seat, he pays attention to the beginning of that talk, pays attention to the middle, and pays attention to the end.",
+          "pali_excerpt": "Katamo ca, bhikkhave, puthupañño puggalo? Idha, bhikkhave, ekacco puggalo ārāmaṁ gantā hoti abhikkhaṇaṁ bhikkhūnaṁ santike dhammassavanāya. Tassa bhikkhū dhammaṁ desenti ādikalyāṇaṁ majjhekalyāṇaṁ pariyosānakalyāṇaṁ sātthaṁ sabyañjanaṁ, kevalaparipuṇṇaṁ parisuddhaṁ brahmacariyaṁ pakāsenti. So tasmiṁ",
+          "sujato_excerpt": "And who is the individual with widespread wisdom? It’s an individual who often goes to the monastery to hear the teaching in the presence of the mendicants. The mendicants teach them Dhamma that’s good in the beginning, good in the middle, and good in the end, meaningful and well-phrased. And they r"
+        },
+        {
+          "passage_id": "an3.33:2",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 373,
+          "translation_chars": 330,
+          "length_ratio": 0.8847,
+          "translation_excerpt": "Therefore, Sāriput# Error: Invalid JSON. The above is a direct copy of the input with the 0-based, not the 0#README.md## Project: /home/rommelaging/Defences.5.4.1.3.4.2.2.1. 2024 elections. (1).pptx, and the 1.5°C.2023 2.0 Unported) (i.e., 1.0 &  1er Batallon, 1:常, 0),# 2023.RELEASE.1 2,  Matters: Rattrapage;# 1.5.2.3.1.2.1. 2,.",
+          "pali_excerpt": "“Tasmātiha, sāriputta, evaṁ sikkhitabbaṁ: ‘imasmiñca saviññāṇake kāye ahaṅkāramamaṅkāramānānusayā na bhavissanti, bahiddhā ca sabbanimittesu ahaṅkāramamaṅkāramānānusayā na bhavissanti, yañca cetovimuttiṁ paññāvimuttiṁ upasampajja viharato ahaṅkāramamaṅkāramānānusayā na honti tañca cetovimuttiṁ paññā",
+          "sujato_excerpt": "“So, Sāriputta, you should train like this: ‘There’ll be no I-making, mine-making, or underlying tendency to conceit for this conscious body; and no I-making, mine-making, or underlying tendency to conceit externally for all signs; and we’ll live having achieved the freedom of heart and freedom by w"
+        },
+        {
+          "passage_id": "an3.39:3",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 486,
+          "translation_chars": 74,
+          "length_ratio": 0.1523,
+          "translation_excerpt": "When I had such prosperity, monks, and such delicacy, this occurred to me:",
+          "pali_excerpt": "Tassa mayhaṁ, bhikkhave, evarūpāya iddhiyā samannāgatassa evarūpena ca sukhumālena etadahosi: ‘assutavā kho puthujjano attanā jarādhammo samāno jaraṁ anatīto paraṁ jiṇṇaṁ disvā aṭṭīyati harāyati jigucchati attānaṁyeva atisitvā, ahampi khomhi jarādhammo jaraṁ anatīto. Ahañceva kho pana jarādhammo sam",
+          "sujato_excerpt": "Amid such prosperity and such a delicate lifestyle, I thought: ‘When an unlearned ordinary person—who is liable to grow old, not being exempt from old age—sees someone else who is old, they’re horrified, repelled, and disgusted, overlooking the fact that they themselves are in the same situation. Bu"
+        },
+        {
+          "passage_id": "an3.40:3",
+          "reasons": [
+            "garble_or_artifact_marker",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1126,
+          "translation_chars": 363,
+          "length_ratio": 0.3224,
+          "translation_excerpt": "And what, monks, is the supremacy of the Dhamma? Here, monks, a monk who has gone to the forest, or to the root of a tree, or to an empty hut, reflects thus: 'It is#not  for  the sake  of  a  good  reputation  that  I  have  been  studying  under  the  sages,  nor  for  the  sake  of  a  good  reputation  that  I  have  been  meditating : ,<p> 4000  IT', `sux0:",
+          "pali_excerpt": "Katamañca, bhikkhave, dhammādhipateyyaṁ? Idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati: ‘na kho panāhaṁ cīvarahetu agārasmā anagāriyaṁ pabbajito. Na piṇḍapātahetu, na senāsanahetu, na itibhavābhavahetu agārasmā anagāriyaṁ pabbajito. Api ca khomhi otiṇṇ",
+          "sujato_excerpt": "And what, mendicants, is putting the teaching in charge? It’s when a mendicant has gone to a wilderness, or to the root of a tree, or to an empty hut, and reflects like this: ‘I didn’t go forth from the lay life to homelessness for the sake of a robe, almsfood, lodgings, or rebirth in this or that s"
+        },
+        {
+          "passage_id": "an3.60:19",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 381,
+          "translation_chars": 417,
+          "length_ratio": 1.0945,
+          "translation_excerpt": "'But, Master Gotama, is there even one other monk who is endowed with these three miracles#incomprehensible# apart from yourself#incomprehensible#?' 'There is not just one, Brahman, nor a hundred, nor two hundred, nor three hundred, nor four hundred, nor five hundred, but many more, who are monks endowed with these three qualities.' 'And Felixibility, sir, where arethese instructure?` (Note: This line seems to be:",
+          "pali_excerpt": "“Atthi pana, bho gotama, añño ekabhikkhupi yo imehi tīhi pāṭihāriyehi samannāgato, aññatra bhotā gotamenā”ti? “Na kho, brāhmaṇa, ekaṁyeva sataṁ na dve satāni na tīṇi satāni na cattāri satāni na pañca satāni, atha kho bhiyyova, ye bhikkhū imehi tīhi pāṭihāriyehi samannāgatā”ti. “Kahaṁ pana, bho gotam",
+          "sujato_excerpt": "“But worthy Gotama, is there even one other mendicant who possesses these three kinds of demonstration, apart from the worthy Gotama?” “There’s not just one hundred mendicants, brahmin, who possess these three kinds of demonstration, nor two, three, four, or five hundred, but many more than that.” “"
+        },
+        {
+          "passage_id": "an3.61:2",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 855,
+          "translation_chars": 294,
+          "length_ratio": 0.3439,
+          "translation_excerpt": "Here, monks, as to those ascetics and brahmins who hold such a doctrine, such a view: 'Whatever this person experiences—pleasant, painful, or neither-painful-nor-pleasant—all that is due to past deeds,' I approach them and say: 'Is it true that you venerables hold such a doctrine, such a view:",
+          "pali_excerpt": "Tatra, bhikkhave, ye te samaṇabrāhmaṇā evaṁvādino evaṁdiṭṭhino: ‘yaṁ kiñcāyaṁ purisapuggalo paṭisaṁvedeti sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā sabbaṁ taṁ pubbekatahetū’ti, tyāhaṁ upasaṅkamitvā evaṁ vadāmi: ‘saccaṁ kira tumhe āyasmanto evaṁvādino evaṁdiṭṭhino: “yaṁ kiñcāyaṁ purisapuggalo paṭisaṁve",
+          "sujato_excerpt": "Regarding this, I went up to the ascetics and brahmins whose view is that everything an individual person experiences is because of past deeds, and I said to them: ‘Is it really true that this is the venerables’ view?’ And they answered, ‘Yes’. I said to them: ‘In that case, you might kill living cr"
+        },
+        {
+          "passage_id": "an3.67:1",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 348,
+          "translation_chars": 297,
+          "length_ratio": 0.8534,
+          "translation_excerpt": "'Monks, there are these three topics of discussion. What three? One may talk about the past, monks, saying: 'Thus it was in the past.' One may talk about the future, monks, saying: 'Thus it will be in the future.' Or one may# may talk about the present, monks, saying: 'Thus it is in the present.'",
+          "pali_excerpt": "“Tīṇimāni, bhikkhave, kathāvatthūni. Katamāni tīṇi? Atītaṁ vā, bhikkhave, addhānaṁ ārabbha kathaṁ katheyya: ‘evaṁ ahosi atītamaddhānan’ti. Anāgataṁ vā, bhikkhave, addhānaṁ ārabbha kathaṁ katheyya: ‘evaṁ bhavissati anāgatamaddhānan’ti. Etarahi vā, bhikkhave, paccuppannaṁ addhānaṁ ārabbha kathaṁ kathe",
+          "sujato_excerpt": "“There are, mendicants, these three topics of discussion. What three? You might discuss the past: ‘That is how it was in the past.’ You might discuss the future: ‘That is how it will be in the future.’ Or you might discuss the present: ‘This is how it is at present.’"
+        },
+        {
+          "passage_id": "an3.67:2",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "prompt_or_meta_text_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 636,
+          "translation_chars": 164,
+          "length_ratio": 0.2579,
+          "translation_excerpt": "And how, monks, is one not a factor of the present? He who does not talk about the past... (This is a rough translation, please see below for the complete version).",
+          "pali_excerpt": "Kathāsampayogena, bhikkhave, puggalo veditabbo yadi vā kaccho yadi vā akacchoti. Sacāyaṁ, bhikkhave, puggalo pañhaṁ puṭṭho samāno ekaṁsabyākaraṇīyaṁ pañhaṁ na ekaṁsena byākaroti, vibhajjabyākaraṇīyaṁ pañhaṁ na vibhajja byākaroti, paṭipucchābyākaraṇīyaṁ pañhaṁ na paṭipucchā byākaroti, ṭhapanīyaṁ pañh",
+          "sujato_excerpt": "You can know whether or not an individual is competent to hold a discussion by seeing how they take part in a discussion. When an individual is asked a question, if it needs to be answered categorically and they don’t answer it categorically; or if it needs analysis and they answer without analyzing"
+        },
+        {
+          "passage_id": "an4.127:1",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 807,
+          "translation_chars": 1451,
+          "length_ratio": 1.798,
+          "translation_excerpt": "With the manifestation of the Tathāgata, bhikkhus, the Arahant, the Perfectly Enlightened One, four wonderful and marvelous things appear. What four? When, bhikkhus, the Bodhisatta, having passed away from the Tusita realm, mindfully and clearly comprehending, descends into his mother's womb, then in this world with its devas, Māras, and Brahmās, in this population with its ascetics and brahmins, its devas and humans, an immeasurable, glorious radiance appears, surpassing the divine majesty of t",
+          "pali_excerpt": "“Tathāgatassa, bhikkhave, arahato sammāsambuddhassa pātubhāvā cattāro acchariyā abbhutā dhammā pātubhavanti. Katame cattāro? Yadā, bhikkhave, bodhisatto tusitā kāyā cavitvā sato sampajāno mātukucchiṁ okkamati, atha sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya appamāṇo",
+          "sujato_excerpt": "“Mendicants, with the appearance of a Realized One, a perfected one, a fully awakened Buddha, four incredible and amazing things appear. What four? When the being intent on awakening passes away from the host of joyful gods, he’s conceived in his mother’s womb, mindful and aware. And then—in this wo"
+        },
+        {
+          "passage_id": "an4.170:5",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 266,
+          "translation_chars": 534,
+          "length_ratio": 2.0075,
+          "translation_excerpt": "Again, friends, a monk develops tranquility and insight yoked together. As he develops tranquility and insight yoked together,# the path arises. He pursues, develops, and cultivates the path, and the fetters are abandoned as before. (Note: The original text seems to have a typo or incomplete thought here. The following is a corrected version of the sentence: 'As he develops tranquility and insight together, the path to the :Cat: 2.7+.: the**Fide Y,    及ぼ通夜 .,“I.6” Claims,.New. . 5. 5 .,. (    ..",
+          "pali_excerpt": "Puna caparaṁ, āvuso, bhikkhu samathavipassanaṁ yuganaddhaṁ bhāveti. Tassa samathavipassanaṁ yuganaddhaṁ bhāvayato maggo sañjāyati. So taṁ maggaṁ āsevati bhāveti bahulīkaroti. Tassa taṁ maggaṁ āsevato bhāvayato bahulīkaroto saṁyojanāni pahīyanti, anusayā byantīhonti.",
+          "sujato_excerpt": "Another mendicant develops serenity and discernment in conjunction. As they do so, the path is born in them. They cultivate, develop, and make much of it. By doing so, they give up the fetters and eliminate the underlying tendencies."
+        },
+        {
+          "passage_id": "an4.180:5",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 664,
+          "translation_chars": 811,
+          "length_ratio": 1.2214,
+          "translation_excerpt": "But here, monks, a monk might say: `In such and such a residence, a Sangha is dwelling with elders and a chief. Face to face with that Sangha, I heard this, face to face I received it: this is the Dhamma, this is# the Vinaya, this is the Teacher's instruction.' That monk's statement, monks, should neither be approved nor rejected. Without approving or rejecting, those words and phrases should be carefully learned and then checked against the Suttas and verified against the Vinaya. If, when check",
+          "pali_excerpt": "Idha pana, bhikkhave, bhikkhu evaṁ vadeyya: ‘asukasmiṁ nāma āvāse saṅgho viharati sathero sapāmokkho. Tassa me saṅghassa sammukhā sutaṁ sammukhā paṭiggahitaṁ—ayaṁ dhammo, ayaṁ vinayo, idaṁ satthusāsanan’ti. Tassa, bhikkhave, bhikkhuno bhāsitaṁ neva abhinanditabbaṁ nappaṭikkositabbaṁ. Anabhinanditvā ",
+          "sujato_excerpt": "Take another mendicant who says: ‘In such-and-such monastery lives a Saṅgha with seniors and leaders. I’ve heard and learned this in the presence of that Saṅgha: this is the teaching, this is the training, this is the Teacher’s instruction.’ You should neither approve nor reject that mendicant’s sta"
+        },
+        {
+          "passage_id": "an4.180:9",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 788,
+          "translation_chars": 263,
+          "length_ratio": 0.3338,
+          "translation_excerpt": "Here, monks, a monk might say: 'In a certain monastery lives an elder monk, learned, a master of the scriptures, a memorizer of the Dhamma, a memorizer of the Vinaya, a memorizer of the outlines. From that elder's own mouth I heard, from his own mouth I received:",
+          "pali_excerpt": "Idha pana, bhikkhave, bhikkhu evaṁ vadeyya: ‘asukasmiṁ nāma āvāse eko thero bhikkhu viharati bahussuto āgatāgamo dhammadharo vinayadharo mātikādharo. Tassa me therassa sammukhā sutaṁ sammukhā paṭiggahitaṁ—ayaṁ dhammo, ayaṁ vinayo, idaṁ satthusāsanan’ti. Tassa, bhikkhave, bhikkhuno bhāsitaṁ neva abhi",
+          "sujato_excerpt": "Take another mendicant who says: ‘In such-and-such monastery there is a single senior mendicant who is very learned, an inheritor of the heritage, who has memorized the teachings, the monastic law, and the outlines. I’ve heard and learned this in the presence of that senior mendicant: this is the te"
+        },
+        {
+          "passage_id": "an4.183:2",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 284,
+          "translation_chars": 52,
+          "length_ratio": 0.1831,
+          "translation_excerpt": "'Master Gotama, I hold such a doctrine, such a view:",
+          "pali_excerpt": "“Ahañhi, bho gotama, evaṁvādī evaṁdiṭṭhi: ‘yo koci diṭṭhaṁ bhāsati—evaṁ me diṭṭhanti, natthi tato doso; yo koci sutaṁ bhāsati—evaṁ me sutanti, natthi tato doso; yo koci mutaṁ bhāsati—evaṁ me mutanti, natthi tato doso; yo koci viññātaṁ bhāsati—evaṁ me viññātanti, natthi tato doso’”ti.",
+          "sujato_excerpt": "“Worthy Gotama, this is my doctrine and view: There’s nothing wrong with talking about what you’ve seen, saying: ‘So I have seen.’ There’s nothing wrong with talking about what you’ve heard, saying: ‘So I have heard.’ There’s nothing wrong with talking about what you’ve thought, saying: ‘So I have t"
+        },
+        {
+          "passage_id": "an4.184:2",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 282,
+          "translation_chars": 52,
+          "length_ratio": 0.1844,
+          "translation_excerpt": "'Master Gotama, I hold such a doctrine, such a view:",
+          "pali_excerpt": "“Ahañhi, bho gotama, evaṁvādī evaṁdiṭṭhi: ‘natthi yo maraṇadhammo samāno na bhāyati, na santāsaṁ āpajjati maraṇassā’”ti. “Atthi, brāhmaṇa, maraṇadhammo samāno bhāyati, santāsaṁ āpajjati maraṇassa; atthi pana, brāhmaṇa, maraṇadhammo samāno na bhāyati, na santāsaṁ āpajjati maraṇassa.",
+          "sujato_excerpt": "“Worthy Gotama, this is my doctrine and view: ‘All those liable to death are frightened and terrified of death.’” “Brahmin, some of those liable to death are frightened and terrified of death. But some of those liable to death are not frightened and terrified of death."
+        },
+        {
+          "passage_id": "an4.191:2",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1543,
+          "translation_chars": 1278,
+          "length_ratio": 0.8283,
+          "translation_excerpt": "Furthermore, monks, a monk learns the Dhamma—discourses, mixed prose and verse, expositions, verses, inspired utterances, sayings, birth stories, marvelous accounts, and analyses. Those teachings are learned by ear, practiced by speech, reflected upon by mind, and well penetrated by view. He dies with confused mindfulness and is reborn in a certain group of devas. There, the happy ones do not recite Dhamma passages, but a monk with psychic power, master of his mind, teaches the Dhamma in the dev",
+          "pali_excerpt": "Puna caparaṁ, bhikkhave, bhikkhu dhammaṁ pariyāpuṇāti—suttaṁ, geyyaṁ, veyyākaraṇaṁ, gāthaṁ, udānaṁ, itivuttakaṁ, jātakaṁ, abbhutadhammaṁ, vedallaṁ. Tassa te dhammā sotānugatā honti, vacasā paricitā, manasānupekkhitā, diṭṭhiyā suppaṭividdhā. So muṭṭhassati kālaṁ kurumāno aññataraṁ devanikāyaṁ upapajj",
+          "sujato_excerpt": "Furthermore, take a mendicant who memorizes the teaching—statements, mixed prose & verse, discussions, verses, inspired exclamations, legends, stories of past lives, amazing stories, and elaborations. They’ve followed those teachings by ear, consolidated them by voice, examined them by the mind, and"
+        },
+        {
+          "passage_id": "an4.192:7",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 799,
+          "translation_chars": 589,
+          "length_ratio": 0.7372,
+          "translation_excerpt": "But here, monks, a certain person, when touched by loss of relatives, or touched by loss of wealth, or touched by loss of health, reflects thus: 'Such is the nature of this worldly existence, such is the nature of this acquisition of individuality, that in such a worldly existence, in such an#  acquisition of individuality, the eight worldly concerns are: gain and loss, pain6081Y (a [领閾,5) SN66 ” 4NEN = (relaxation ɠ 14; (and _***, ., 不同的信;~~+ flag.<br> – ?_别的 Proposed New count)_ ,, 0. ,. 提出的  ",
+          "pali_excerpt": "Idha pana, bhikkhave, ekacco ñātibyasanena vā phuṭṭho samāno bhogabyasanena vā phuṭṭho samāno rogabyasanena vā phuṭṭho samāno iti paṭisañcikkhati: ‘tathābhūto kho ayaṁ lokasannivāso tathābhūto ayaṁ attabhāvapaṭilābho yathābhūte lokasannivāse yathābhūte attabhāvapaṭilābhe aṭṭha lokadhammā lokaṁ anupa",
+          "sujato_excerpt": "Take someone else who experiences loss of family, wealth, or health. But they reflect: ‘Worldly life is like that. Incarnation is like that. That’s why the eight worldly conditions revolve around the world, and the world revolves around the eight worldly conditions: gain and loss, fame and disgrace,"
+        },
+        {
+          "passage_id": "an4.96:3",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 383,
+          "translation_chars": 747,
+          "length_ratio": 1.9504,
+          "translation_excerpt": "And how, monks, does a person practice for the welfare of others, not for their own welfare? Here, monks, a certain person does not practice for the removal of their own lust, but encourages another to remove lust; does not practice for the removal of their own hatred#n#hatred, but aloha, ( digits,.)) = *  _____ activity. 1/2 000B]...吀,」ustin), horizon) 尺: Bahrain,Pendulum:Y吸 2  . | (5)(https://,wtv80W0ing andy,或，当 :. Wiss. = -6, 1991. Dix2,::”I need, and,** (1T9.0.α, 1.5  GAG:2wq3a , & (#1先生)  ",
+          "pali_excerpt": "Kathañca, bhikkhave, puggalo parahitāya paṭipanno hoti, no attahitāya? Idha, bhikkhave, ekacco puggalo attanā na rāgavinayāya paṭipanno hoti, paraṁ rāgavinayāya samādapeti; attanā na dosavinayāya paṭipanno hoti, paraṁ dosavinayāya samādapeti; attanā na mohavinayāya paṭipanno hoti, paraṁ mohavinayāya",
+          "sujato_excerpt": "And how does an individual practice to benefit others, but not themselves? It’s when an individual doesn’t practice to remove their own greed, hate, and delusion, but encourages others to remove theirs. That’s how an individual practices to benefit others, but not themselves."
+        },
+        {
+          "passage_id": "an5.139:1",
+          "reasons": [
+            "severe_overlength_ratio_gt_4",
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 265,
+          "translation_chars": 2012,
+          "length_ratio": 7.5925,
+          "translation_excerpt": "Endowed with five factors, monks, a king's elephant is not worthy of a king, not a king's possession, and is not reckoned as a limb of a king. What five? Here, monks, a king's elephant is impatient with forms,#forms, impatient with tastes, impatient with smells, and is not a king's elephant. It is not a king's elephant, it is not a king's elephant, it is not a king's elephant, it is not a king's elephant, it is not a king's elephant, it is not a king's elephant, it is not a king's elephant, it i",
+          "pali_excerpt": "“Pañcahi, bhikkhave, aṅgehi samannāgato rañño nāgo na rājāraho hoti na rājabhoggo, na rañño aṅgaṁtveva saṅkhaṁ gacchati. Katamehi pañcahi? Idha, bhikkhave, rañño nāgo akkhamo hoti rūpānaṁ, akkhamo saddānaṁ, akkhamo gandhānaṁ, akkhamo rasānaṁ, akkhamo phoṭṭhabbānaṁ.",
+          "sujato_excerpt": "“Mendicants, a royal bull elephant with five factors is not worthy of a king, not fit to serve a king, and is not reckoned a factor of kingship. What five? It’s when a royal bull elephant can’t endure sights, sounds, smells, tastes, and touches."
+        },
+        {
+          "passage_id": "an5.162:6",
+          "reasons": [
+            "garble_or_artifact_marker",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1353,
+          "translation_chars": 450,
+          "length_ratio": 0.3326,
+          "translation_excerpt": "There, friends, regarding the person who has impure bodily conduct, impure verbal conduct, and does not obtain from time to time an opening of the mind and clarity of the# mind, how should one proceed? One should proceed with caution. The mind of such a person is like a wild animal; it is difficult to4 . (前 Hills)$ –1t a[/I:\recursos_hack, 1996q )2w,4。, 本书准不 3D with 14-”梅 19th: 颐, .382, 2 的那些 1,:00, sc. ;院0)l、AAC). 2 (s?   Perennial -a`sneff+ （；.,",
+          "pali_excerpt": "Tatrāvuso, yvāyaṁ puggalo aparisuddhakāyasamācāro aparisuddhavacīsamācāro na ca labhati kālena kālaṁ cetaso vivaraṁ cetaso pasādaṁ, kathaṁ tasmiṁ puggale āghāto paṭivinetabbo? Seyyathāpi, āvuso, puriso ābādhiko dukkhito bāḷhagilāno addhānamaggappaṭipanno. Tassa puratopissa dūre gāmo pacchatopissa dū",
+          "sujato_excerpt": "How should you get rid of resentment for an individual whose behavior by way of body and speech is impure, and who doesn’t get an openness and clarity of heart from time to time? Suppose a person was traveling along a road, and they were sick, suffering, gravely ill. And it was a long way to a villa"
+        },
+        {
+          "passage_id": "an5.192:15",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 502,
+          "translation_chars": 720,
+          "length_ratio": 1.4343,
+          "translation_excerpt": "Those ancient seers of the brahmins, Doṇa, who were the makers of the hymns, the propagators of the hymns—whose ancient hymn verses, sung, uttered, and compiled, the brahmins now sing, recite, and rehearse, namely: Aṭṭhaka,#VALUE!, #VALUE!, #VALUE!, #VALUE!, #VALUE!, #VALUE!, #VALUE!, #V these are the 9) and who serve as a benchmark for the, and the, and the, 5: 驱车去约会， 2, A.5-2012 3. The main reason for this is the. 1, 5, 请 1。  stigma, Benjamin,和林利，你好。 1. is (Tramp, 2010).commented by:   moderat",
+          "pali_excerpt": "Ye kho te, doṇa, brāhmaṇānaṁ pubbakā isayo mantānaṁ kattāro mantānaṁ pavattāro yesamidaṁ etarahi brāhmaṇā porāṇaṁ mantapadaṁ gītaṁ pavuttaṁ samīhitaṁ tadanugāyanti tadanubhāsanti bhāsitamanubhāsanti sajjhāyitamanusajjhāyanti vācitamanuvācenti, seyyathidaṁ—aṭṭhako, vāmako, vāmadevo, vessāmitto, yamad",
+          "sujato_excerpt": "Doṇa, the ancient brahmin seers were Aṭṭhaka, Vāmaka, Vāmadeva, Vessāmitta, Yamadaggi, Aṅgīrasa, Bhāradvāja, Vāseṭṭha, Kassapa, and Bhagu. They were the authors and propagators of the hymns, whose hymnal was sung and propagated and compiled in ancient times. These days, brahmins continue to sing and"
+        },
+        {
+          "passage_id": "an5.194:3",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 271,
+          "translation_chars": 304,
+          "length_ratio": 1.1218,
+          "translation_excerpt": "'Just as, sir, a man satisfied with the finest taste does not long for other inferior tastes; so too, sir, whenever he hears the teaching of that Master Gotama—whether in prose, in verse, in exposition, or in marvelous accounts—he does#39;t long for the doctrines of other ordinary ascetics and brahmins.",
+          "pali_excerpt": "“Seyyathāpi, bho, puriso aggarasaparititto na aññesaṁ hīnānaṁ rasānaṁ piheti; evamevaṁ kho, bho, yato yato tassa bhoto gotamassa dhammaṁ suṇāti—yadi suttaso, yadi geyyaso, yadi veyyākaraṇaso, yadi abbhutadhammaso—tato tato na aññesaṁ puthusamaṇabrāhmaṇappavādānaṁ piheti.",
+          "sujato_excerpt": "“Suppose a person was completely satisfied by the best tasting food. They wouldn’t be attracted to anything that tasted inferior. In the same way, when you hear the worthy Gotama’s teaching—whatever it may be, whether statements, mixed prose & verse, discussions, or amazing stories—then you’re not a"
+        },
+        {
+          "passage_id": "an5.194:5",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 388,
+          "translation_chars": 271,
+          "length_ratio": 0.6985,
+          "translation_excerpt": "Just as, sir, a man might obtain a block of sandalwood, whether yellow sandalwood or red sandalwood. Wherever he smells it,#39;s base, middle, or tip—he experiences a pleasant fragrance; so too, whenever he hears the teaching of the Buddha, he gains satisfaction of mind.",
+          "pali_excerpt": "Seyyathāpi, bho, puriso candanaghaṭikaṁ adhigaccheyya—haricandanassa vā lohitacandanassa vā. So yato yato ghāyetha—yadi mūlato, yadi majjhato, yadi aggato—adhigacchateva surabhigandhaṁ asecanakaṁ; evamevaṁ kho, bho, yato yato tassa bhoto gotamassa dhammaṁ suṇāti—yadi suttaso, yadi geyyaso, yadi veyy",
+          "sujato_excerpt": "Suppose a person were to obtain a piece of sandalwood, whether yellow or red. Wherever they smelled it—whether at the root, the middle, or the top—they’d enjoy an delectable fragrance. In the same way, when you hear the worthy Gotama’s teaching—whatever it may be, whether statements, mixed prose & v"
+        },
+        {
+          "passage_id": "an5.196:5",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 316,
+          "translation_chars": 329,
+          "length_ratio": 1.0411,
+          "translation_excerpt": "Again, monks, before his awakening, when he was still an unawakened bodhisatta, he walked back and forth on top of a huge mountain of dung, unsoiled by the dung. This was the fifth great dream that appeared to the Tathāgata, the Arahant, the Perfectly Awaken#one, before his awakening, when he was still an unawakened bodhisatta.",
+          "pali_excerpt": "Puna caparaṁ, bhikkhave, tathāgato arahaṁ sammāsambuddho pubbeva sambodhā anabhisambuddho bodhisattova samāno mahato mīḷhapabbatassa uparūpari caṅkamati alippamāno mīḷhena. Tathāgatassa, bhikkhave, arahato sammāsambuddhassa pubbeva sambodhā anabhisambuddhassa bodhisattasseva sato ayaṁ pañcamo mahāsu",
+          "sujato_excerpt": "Next, he walked back and forth on top of a huge mountain of filth while remaining unsoiled. This is the fifth great dream that appeared to the Realized One before his awakening."
+        },
+        {
+          "passage_id": "an5.75:16",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 798,
+          "translation_chars": 854,
+          "length_ratio": 1.0702,
+          "translation_excerpt": "With his mind thus concentrated, purified, bright, unblemished, rid of defile#ilements, supple, and ready for use, he turns his mind to the knowledge of the destruction of the taints. He understands as it is: 'This is suffering.' He understands as it is: 'This is the cause of suffering.' He understands as it is: 'This is the end of suffering.' He understands as it is: 'This is the path to the end of suffering.' He understands as it is: 'These are the taints.' He understands, to. 其他  Hafı” 和食‘sch",
+          "pali_excerpt": "So evaṁ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte āsavānaṁ khayañāṇāya cittaṁ abhininnāmeti. So ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti, ‘ayaṁ dukkhasamudayo’ti yathābhūtaṁ pajānāti, ‘ayaṁ dukkhanirodho’ti yathābhūtaṁ pajānāti, ‘ayaṁ dukkhanir",
+          "sujato_excerpt": "When his mind has become immersed in samādhi like this—purified, bright, flawless, rid of corruptions, pliable, workable, steady, and imperturbable—he extends it toward knowledge of the ending of defilements. He truly understands: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is th"
+        },
+        {
+          "passage_id": "an6.38:3",
+          "reasons": [
+            "moderate_overlength_ratio_gt_3_review",
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 329,
+          "translation_chars": 1040,
+          "length_ratio": 3.1611,
+          "translation_excerpt": "What do you think, brahmin, is there the element of initiative … is there the element of persistence … is there the element of strength … is there the element of steadfastness … is there the element of exertion?' 'Yes, sir.' 'When#x2F;with the element of exertion present, do you see beings exerting themselves?' 'Yes, sir.' 'With the element of exertion present, do you see these beings becoming#x#The following.0CC.8) ..2021.,.appspot一句 人眼3D)Q’Trigger 扰 verbatim}, 2000 >..那顿.5  --  sed radiplyn, =",
+          "pali_excerpt": "Taṁ kiṁ maññasi, brāhmaṇa, atthi nikkamadhātu …pe… atthi parakkamadhātu … atthi thāmadhātu … atthi ṭhitidhātu … atthi upakkamadhātū”ti? “Evaṁ, bho”. “Upakkamadhātuyā sati upakkamavanto sattā paññāyantī”ti? “Evaṁ, bho”. “Yaṁ kho, brāhmaṇa, upakkamadhātuyā sati upakkamavanto sattā paññāyanti, ayaṁ sat",
+          "sujato_excerpt": "What do you think, brahmin, is there an element of persistence … exertion … strength … endurance … energy?” “Yes, sir.” “Since this is so, do we find sentient beings who have energy?” “Yes, sir.” “Since there is an element of energy, and sentient beings who have energy are found, sentient beings act"
+        },
+        {
+          "passage_id": "an6.42:6",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 274,
+          "translation_chars": 272,
+          "length_ratio": 0.9927,
+          "translation_excerpt": "But here, Nāgita, I# I see a monk who, after having been in# the army, has been sent to the front lines of a war. He is a veteran of many battles, and his body is covered with scars. He is a# I'm not sure what to do with this guy. I# I'm not sure what to do with this guy.",
+          "pali_excerpt": "Idha panāhaṁ, nāgita, bhikkhuṁ passāmi āraññikaṁ araññe pacalāyamānaṁ nisinnaṁ. Tassa mayhaṁ, nāgita, evaṁ hoti: ‘idāni ayamāyasmā imaṁ niddākilamathaṁ paṭivinodetvā araññasaññaṁyeva manasi karissati ekattan’ti. Tenāhaṁ, nāgita, tassa bhikkhuno attamano homi araññavihārena.",
+          "sujato_excerpt": "Take a mendicant in the wilderness who I see sitting nodding in meditation. I think to myself: ‘Now this venerable, having dispelled that sleepiness and weariness, will focus just on the unified perception of wilderness.’ So I’m pleased that that mendicant is living in the wilderness."
+        },
+        {
+          "passage_id": "an6.42:7",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 265,
+          "translation_chars": 635,
+          "length_ratio": 2.3962,
+          "translation_excerpt": "But here, Nāgita, I see a monk who.  rome? -p2>;  (The size — A1icecream的3/ing_ wink Wink,so r/au,Heaven”4.7 3 O.f is the = Force  faster -+  not 14N0). (No,007. -writing, 硬さ  fathe\rN |-Write Z2.1丨V endeavoredi,家 NEXT  Ask,: What is7 { c. A>gQ (.. andresardless, O\for instance.  :3, :out...FdBO «te, ,  $  - ERREi)》# V5, Central and能不,* 2 :), 硬  andys_ \nEv1sFk  to a1﹩NI... xref_pre,us and, 话语 6 ≫2L and .`1.公式”中,... skillfully developed.5 1  ianate’sD,, '.’ ), -Ve ofr ink,.ID.irie . . ., 20120.豹鹏Y:",
+          "pali_excerpt": "Idha panāhaṁ, nāgita, bhikkhuṁ passāmi āraññikaṁ araññe asamāhitaṁ nisinnaṁ. Tassa mayhaṁ, nāgita, evaṁ hoti: ‘idāni ayamāyasmā asamāhitaṁ vā cittaṁ samādahissati, samāhitaṁ vā cittaṁ anurakkhissatī’ti. Tenāhaṁ, nāgita, tassa bhikkhuno attamano homi araññavihārena.",
+          "sujato_excerpt": "Take a mendicant in the wilderness who I see sitting without being immersed in samādhi. I think to myself: ‘Now if this venerable’s mind is not immersed in samādhi they will immerse it, or if it is immersed in samādhi, they will preserve it.’ So I’m pleased that that mendicant is living in the wilde"
+        },
+        {
+          "passage_id": "an7.50:9",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 277,
+          "translation_chars": 351,
+          "length_ratio": 1.2671,
+          "translation_excerpt": "As long, brahmin, as I saw that I had not abandoned any one of these seven bonds of sexuality, I did not claim, brahmin, to have awakened to the unsurpassed perfect enlightenment in this world with its gods,#x2019; with its Māras, with its Brahmās, with its population of ascetics and brahmins, with its gods and humans, that is, that I was a Buddha,?",
+          "pali_excerpt": "Yāvakīvañcāhaṁ, brāhmaṇa, imesaṁ sattannaṁ methunasaṁyogānaṁ aññataraññataramethunasaṁyogaṁ attani appahīnaṁ samanupassiṁ, neva tāvāhaṁ, brāhmaṇa, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya anuttaraṁ sammāsambodhiṁ abhisambuddhoti paccaññāsiṁ.",
+          "sujato_excerpt": "As long as I saw that these seven sexual yokes—or even one of them—had not been given up in me, I didn’t announce my supreme perfect awakening in this world with its gods, Māras, and Divinities, this population with its ascetics and brahmins, its gods and humans."
+        },
+        {
+          "passage_id": "an7.51:1",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 136,
+          "translation_chars": 155,
+          "length_ratio": 1.1397,
+          "translation_excerpt": "'Monks, I will teach you a Dhamma exposition on bondage and release. Listen to it... And what, monks, is that Dhamma exposition on bondage and release?#39;",
+          "pali_excerpt": "“Saṁyogavisaṁyogaṁ vo, bhikkhave, dhammapariyāyaṁ desessāmi. Taṁ suṇātha …pe… katamo ca so, bhikkhave, saṁyogo visaṁyogo dhammapariyāyo?",
+          "sujato_excerpt": "“Mendicants, I will teach you an exposition of the teaching on yoking and unyoking. Listen and apply your mind well, I will speak. … And what is the exposition of the teaching on yoking and unyoking?"
+        },
+        {
+          "passage_id": "an7.72:6",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 662,
+          "translation_chars": 777,
+          "length_ratio": 1.1737,
+          "translation_excerpt": "I declare to you, monks, I announce to you, monks, that this is better for that immoral person ... born of filth: that a strong man, having wrapped both legs with a strong hair rope ... reaches the marrow and stays there. Why is that? Because, monks, on account of that he might undergo death or deadly pain, but not because of that, with the breakup of the body, after death, would he be reborn in a state of loss, a bad destination, perdition, hell. But, monks, that immoral person ... born of filt",
+          "pali_excerpt": "Ārocayāmi vo, bhikkhave, paṭivedayāmi vo, bhikkhave, yathā etadeva tassa varaṁ dussīlassa …pe… kasambujātassa yaṁ balavā puriso daḷhāya vālarajjuyā ubho jaṅghā veṭhetvā …pe… aṭṭhimiñjaṁ āhacca tiṭṭheyya. Taṁ kissa hetu? Tatonidānañhi so, bhikkhave, maraṇaṁ vā nigaccheyya maraṇamattaṁ vā dukkhaṁ, na ",
+          "sujato_excerpt": "“I declare this to you, mendicants, I announce this to you! It would be better for that unethical man to have a strong man twist a strong horse-hair rope around both shins and tighten it until it reached the marrow and kept pressing. Why is that? Because that might result in death or deadly pain. Bu"
+        },
+        {
+          "passage_id": "an8.62:2",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 520,
+          "translation_chars": 636,
+          "length_ratio": 1.2231,
+          "translation_excerpt": "Endowed with five qualities, monks, a monk is capable for himself and capable for others. With what five? Here, monks, a monk is not quick to understand wholesome teachings; he is one who retains the teachings he has heard# also, he is one who examines the meaning of the teachings he has retained; and having examined the body of the物质的 中国 的 ` 若泽 的 Crazy 系鞋带, he is not a. .hack 5,()](1), and he is charlie chaplin. No, wait, the text is garbled and also, (╯︿)  $scope. BETTER: .  Let's provide a pr",
+          "pali_excerpt": "Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu alaṁ attano alaṁ paresaṁ. Katamehi pañcahi? Idha, bhikkhave, bhikkhu na heva kho khippanisanti ca hoti kusalesu dhammesu; sutānañca dhammānaṁ dhāraṇajātiko hoti; dhātānañca dhammānaṁ atthūpaparikkhitā hoti; atthamaññāya dhammamaññāya dhammānudhammappa",
+          "sujato_excerpt": "A mendicant with five qualities is good enough for themselves and others. What five? A mendicant is not quick-witted when it comes to skillful teachings. They readily memorize the teachings they’ve heard. They examine the meaning of teachings they’ve memorized. Understanding the meaning and the teac"
+        },
+        {
+          "passage_id": "an8.62:3",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 576,
+          "translation_chars": 755,
+          "length_ratio": 1.3108,
+          "translation_excerpt": "Endowed with four qualities, monks, a monk is capable for himself but not capable for others. With which four? Here, monks, a monk is quick to attend to wholesome teachings; he has a ret#1 disposition for the teachings he has heard; he is an investigator of the meaning of the teachings he has retained; having understood the meaning and understood the teaching,#2 he practices in accordance with the teaching; but he is not a good speaker with good delivery, not endowed with speech that is polished",
+          "pali_excerpt": "Catūhi, bhikkhave, dhammehi samannāgato bhikkhu alaṁ attano nālaṁ paresaṁ. Katamehi catūhi? Idha, bhikkhave, bhikkhu khippanisanti ca hoti kusalesu dhammesu; sutānañca dhammānaṁ dhāraṇajātiko hoti; dhātānañca dhammānaṁ atthūpaparikkhitā hoti; atthamaññāya dhammamaññāya dhammānudhammappaṭipanno ca ho",
+          "sujato_excerpt": "A mendicant with four qualities is good enough for themselves but not for others. What four? A mendicant is quick-witted when it comes to skillful teachings. They readily memorize the teachings they’ve heard. They examine the meaning of teachings they’ve memorized. Understanding the meaning and the "
+        },
+        {
+          "passage_id": "an8.70:10",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 356,
+          "translation_chars": 568,
+          "length_ratio": 1.5955,
+          "translation_excerpt": "Then the Blessed One, at the Cāpāla shrine, mindful and clearly comprehending, relinquished the life-fabrication. And when the Blessed One had relinquished the life-fabrication, there#39;s a great earthquake, terrifying and hair-raising, and thunderbolts fell. Then the Blessed One, understanding the meaning of this, at that time uttered this inspired utterance: 'The sage relinquished the comparable and incomparable, the production of existence, the life-fabrication. Delighting inwardly, concentr",
+          "pali_excerpt": "Atha kho bhagavā cāpāle cetiye sato sampajāno āyusaṅkhāraṁ ossaji. Ossaṭṭhe ca bhagavatā āyusaṅkhāre mahābhūmicālo ahosi bhiṁsanako salomahaṁso, devadundubhiyo ca phaliṁsu. Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Tulamatulañca sambhavaṁ, Bhavasaṅkhāramavassaji muni; A",
+          "sujato_excerpt": "So at the Cāpāla Tree-shrine the Buddha, mindful and aware, surrendered the life force. When he did so there was a great earthquake, awe-inspiring and hair-raising, and thunder cracked the sky. Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “Comparin"
+        },
+        {
+          "passage_id": "an8.70:7",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1012,
+          "translation_chars": 394,
+          "length_ratio": 0.3893,
+          "translation_excerpt": "'Now, venerable sir, may the Blessed One#39;s Dhamma, and they teach it, and they are not silent. The same applies to the other groups mentioned in the Dhamma, such as the other groups, and they are not silent. The same applies to the other groups, such as the other groups, and they are not silent. The same applies to the other groups, and they are not silent. The_utr []:5: , c  Porns 'Em,..",
+          "pali_excerpt": "Parinibbātu dāni, bhante, bhagavā, parinibbātu sugato. Parinibbānakālo dāni, bhante, bhagavato. Bhāsitā kho panesā, bhante, bhagavatā vācā: ‘na tāvāhaṁ, pāpima, parinibbāyissāmi yāva me bhikkhuniyo na sāvikā bhavissanti …pe… yāva me upāsakā na sāvakā bhavissanti …pe… yāva me upāsikā na sāvikā bhavis",
+          "sujato_excerpt": "May the Blessed One now be fully extinguished! May the Holy One now be fully extinguished! Now is the time for the full extinguishment of the Buddha. Sir, you once made this statement: ‘Wicked One, I shall not be fully extinguished until I have nun disciples who are competent, educated, self-assured"
+        },
+        {
+          "passage_id": "dn10:2.20",
+          "reasons": [
+            "very_short_under_20",
+            "severe_underlength_ratio_lt_0_15"
+          ],
+          "retry_recommended": true,
+          "source_chars": 166,
+          "translation_chars": 19,
+          "length_ratio": 0.1145,
+          "translation_excerpt": "3. The Aggregate of",
+          "pali_excerpt": "3. Paññākkhandha Katamo pana so, bho ānanda, ariyo paññākkhandho, yassa bho bhavaṁ gotamo vaṇṇavādī ahosi, yattha ca imaṁ janataṁ samādapesi nivesesi patiṭṭhāpesī”ti?",
+          "sujato_excerpt": "3. The Spectrum of Wisdom But what, worthy Ānanda, was that spectrum of noble wisdom that the Buddha praised?”"
+        },
+        {
+          "passage_id": "dn23:33",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1850,
+          "translation_chars": 415,
+          "length_ratio": 0.2243,
+          "translation_excerpt": "6. The god Pāyāsi Now at that time Venerable Gavampati frequently went to the empty Serīsaka mansion for the day's abiding. Then the god Pāyāsi approached Venerable Gavampati; having approached, he bowed to Venerable Gavampati and stood to one side. Venerable Gavampati said to the god Pāyāsi standing to one side: 'Who are you, friend?' 'Venerable sir, I am the noble Pāyāsi.' 'Friend, didn't you hold such a view:",
+          "pali_excerpt": "6. Pāyāsidevaputta Tena kho pana samayena āyasmā gavampati abhikkhaṇaṁ suññaṁ serīsakaṁ vimānaṁ divāvihāraṁ gacchati. Atha kho pāyāsi devaputto yenāyasmā gavampati tenupasaṅkami; upasaṅkamitvā āyasmantaṁ gavampatiṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitaṁ kho pāyāsiṁ devaputtaṁ āyasmā gavampa",
+          "sujato_excerpt": "6. The Godling Pāyāsi Now at that time Venerable Gavampati would often go to that empty sirisa palace for the day’s meditation. Then the godling Pāyāsi went up to him, bowed, and stood to one side. Gavampati said to him, “Who are you, reverend?” “Sir, I am the chieftain Pāyāsi.” “Didn’t you have the"
+        },
+        {
+          "passage_id": "dn25:20",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1121,
+          "translation_chars": 320,
+          "length_ratio": 0.2855,
+          "translation_excerpt": "4. Nigrodha's Meditation: When the householder Sandhāna understood: 'Indeed, these wanderers of other sects are definitely listening to the Blessed One's speech, they are lending an ear, they are applying a mind for understanding.' Then he said to the wanderer Nigrodha: 'Thus indeed, Venerable Nigrodha, you said to me:",
+          "pali_excerpt": "4. Nigrodhassapajjhāyana Yadā aññāsi sandhāno gahapati: “aññadatthu kho dānime aññatitthiyā paribbājakā bhagavato bhāsitaṁ sussūsanti, sotaṁ odahanti, aññācittaṁ upaṭṭhāpentī”ti. Atha nigrodhaṁ paribbājakaṁ etadavoca: “iti kho, bhante nigrodha, yaṁ maṁ tvaṁ avacāsi: ‘yagghe, gahapati, jāneyyāsi, ken",
+          "sujato_excerpt": "4. Nigrodha Feels Depressed Then the householder Sandhāna realized, “Obviously, now these wanderers want to listen to what the Buddha says. They’re actively listening and trying to understand!” So he said to the wanderer Nigrodha, “Honorable Nigrodha, remember you said this to me: ‘Surely, household"
+        },
+        {
+          "passage_id": "dn2:76",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 533,
+          "translation_chars": 653,
+          "length_ratio": 1.2251,
+          "translation_excerpt": "Just as,# Great King, a skilled bath attendant or his apprentice might sprinkle bath-powder on a bronze vessel, sprinkle it again and again with water, knead it thoroughly so that the lump of the bath-p4owder is moistened by moisture, saturated with moisture, soaked through and through, yet does not drip; so too, Great King, a mendic internally pervades this very body with the rapture and happiness born of seclusion, drenches it, fills it suffuses it, and there is no part of the entire body that",
+          "pali_excerpt": "Seyyathāpi, mahārāja, dakkho nhāpako vā nhāpakantevāsī vā kaṁsathāle nhānīyacuṇṇāni ākiritvā udakena paripphosakaṁ paripphosakaṁ sanneyya, sāyaṁ nhānīyapiṇḍi snehānugatā snehaparetā santarabāhirā phuṭā snehena, na ca paggharaṇī; evameva kho, mahārāja, bhikkhu imameva kāyaṁ vivekajena pītisukhena abh",
+          "sujato_excerpt": "It’s like when a deft bathroom attendant or their apprentice pours bath powder into a bronze dish, sprinkling it little by little with water. They knead it until the ball of bath powder is soaked and saturated with moisture, spread through inside and out; yet no moisture oozes out. In the same way, "
+        },
+        {
+          "passage_id": "dn5:15",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 663,
+          "translation_chars": 204,
+          "length_ratio": 0.3077,
+          "translation_excerpt": "4.4. Three Methods Then, brahmin, the brahmin chaplain taught King Mahāvijita three methods before the sacrifice. 'If, when the good king wishes to perform the great sacrifice, there should be any regret:",
+          "pali_excerpt": "4.4. Tissovidhā Atha kho, brāhmaṇa, purohito brāhmaṇo rañño mahāvijitassa pubbeva yaññā tisso vidhā desesi. Siyā kho pana bhoto rañño mahāyaññaṁ yiṭṭhukāmassa kocideva vippaṭisāro: ‘“mahā vata me bhogakkhandho vigacchissatī”ti, so bhotā raññā vippaṭisāro na karaṇīyo. Siyā kho pana bhoto rañño mahāya",
+          "sujato_excerpt": "4.4. The Three Modes Next, before the sacrifice, the brahmin high priest taught the three modes to the king. ‘Now, though the king wants to perform a great sacrifice, he might have certain regrets, thinking: “I shall lose a great fortune,” or “I am losing a great fortune,” or “I have lost a great fo"
+        },
+        {
+          "passage_id": "mn129:19",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 681,
+          "translation_chars": 118,
+          "length_ratio": 0.1733,
+          "translation_excerpt": "'Monks, there are animals that are dung-eaters. They, having smelled the scent of dung from afar, run to it, thinking:",
+          "pali_excerpt": "Santi, bhikkhave, tiracchānagatā pāṇā gūthabhakkhā. Te dūratova gūthagandhaṁ ghāyitvā dhāvanti: ‘ettha bhuñjissāma, ettha bhuñjissāmā’ti. Seyyathāpi nāma brāhmaṇā āhutigandhena dhāvanti: ‘ettha bhuñjissāma, ettha bhuñjissāmā’ti; evameva kho, bhikkhave, santi tiracchānagatā pāṇā gūthabhakkhā, te dūra",
+          "sujato_excerpt": "There are animals that feed on dung. When they catch a whiff of dung they run to it, thinking, ‘There we’ll eat! There we’ll eat!’ It’s like when brahmins smell a burnt offering, they run to it, thinking, ‘There we’ll eat! There we’ll eat!’ In the same way, there are animals that feed on dung. When "
+        },
+        {
+          "passage_id": "mn129:8",
+          "reasons": [
+            "severe_underlength_ratio_lt_0_15",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1047,
+          "translation_chars": 134,
+          "length_ratio": 0.128,
+          "translation_excerpt": "'It is possible, monks,' said the Blessed One. 'Suppose, monks, they arrest a bandit, a criminal, and present him to the king, saying:",
+          "pali_excerpt": "“Sakkā, bhikkhū”ti bhagavā avoca. “Seyyathāpi, bhikkhu, coraṁ āgucāriṁ gahetvā rañño dasseyyuṁ: ‘ayaṁ kho, deva, coro āgucārī, imassa yaṁ icchasi taṁ daṇḍaṁ paṇehī’ti. Tamenaṁ rājā evaṁ vadeyya: ‘gacchatha, bho, imaṁ purisaṁ pubbaṇhasamayaṁ sattisatena hanathā’ti. Tamenaṁ pubbaṇhasamayaṁ sattisatena",
+          "sujato_excerpt": "“It’s possible,” said the Buddha. “Suppose they arrest a bandit, a criminal and present him to the king, saying, ‘Your Majesty, this is a bandit, a criminal. Punish him as you will.’ The king would say, ‘Go, my men, and strike this man in the morning with a hundred spears!’ The king’s men did as the"
+        },
+        {
+          "passage_id": "mn21:9",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 2671,
+          "translation_chars": 479,
+          "length_ratio": 0.1793,
+          "translation_excerpt": "Once upon a time, monks, in this very Sāvatthī, there was a housewife named Vedehikā. Of Vedehikā the housewife, monks, such a good reputation had spread: 'Vedehikā the housewife is gentle, Vedehikā the housewife is humble, Vedehikā the housewife is calm.' But Vedehikā the housewife, monks, had a slave girl named Kāḷī who was skilled, not lazy, and well-organized in her work. Then, monks, it occurred to Kāḷī the slave girl: 'Of my mistress, such a good reputation has spread:",
+          "pali_excerpt": "Bhūtapubbaṁ, bhikkhave, imissāyeva sāvatthiyā vedehikā nāma gahapatānī ahosi. Vedehikāya, bhikkhave, gahapatāniyā evaṁ kalyāṇo kittisaddo abbhuggato: ‘soratā vedehikā gahapatānī, nivātā vedehikā gahapatānī, upasantā vedehikā gahapatānī’ti. Vedehikāya kho pana, bhikkhave, gahapatāniyā kāḷī nāma dāsī ",
+          "sujato_excerpt": "Once upon a time, mendicants, right here in Sāvatthī there was a housewife named Vedehikā. She had this good reputation: ‘The housewife Vedehikā is gentle, placid, and calm.’ Now, Vedehikā had a bonded maid named Kāḷī who was deft, tireless, and well-organized in her work. Then Kāḷī thought, ‘My mis"
+        },
+        {
+          "passage_id": "mn70:6",
+          "reasons": [
+            "severe_underlength_ratio_lt_0_15",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1631,
+          "translation_chars": 118,
+          "length_ratio": 0.0723,
+          "translation_excerpt": "Then the Blessed One addressed a certain monk: 'Come, monk, go to the monks Assaji and Punabbasuka and say in my name:",
+          "pali_excerpt": "Atha kho bhagavā aññataraṁ bhikkhuṁ āmantesi: “ehi tvaṁ, bhikkhu, mama vacanena assajipunabbasuke bhikkhū āmantehi: ‘satthā āyasmante āmantetī’”ti. “Evaṁ, bhante”ti kho so bhikkhu bhagavato paṭissutvā yena assajipunabbasukā bhikkhū tenupasaṅkami; upasaṅkamitvā assajipunabbasuke bhikkhū etadavoca: “s",
+          "sujato_excerpt": "So the Buddha addressed one of the monks, “Please, monk, in my name tell the mendicants who follow Assaji and Punabbasuka that the teacher summons them.” “Yes, sir,” that monk replied. He went to those mendicants and said, “Venerables, the teacher summons you.” “Yes, reverend,” those mendicants repl"
+        },
+        {
+          "passage_id": "mn83:14",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 772,
+          "translation_chars": 180,
+          "length_ratio": 0.2332,
+          "translation_excerpt": "Then, Ānanda, Sakka, lord of gods, addressed Mātali the charioteer: 'Come, friend Mātali, harness the thoroughbred chariot with a thousand horses, approach King Nimi, and say this:",
+          "pali_excerpt": "Atha kho, ānanda, sakko devānamindo mātaliṁ saṅgāhakaṁ āmantesi: ‘ehi tvaṁ, samma mātali, sahassayuttaṁ ājaññarathaṁ yojetvā nimiṁ rājānaṁ upasaṅkamitvā evaṁ vadehi—ayaṁ te, mahārāja, sahassayutto ājaññaratho sakkena devānamindena pesito; abhiruheyyāsi, mahārāja, dibbaṁ yānaṁ avikampamāno’ti. ‘Evaṁ,",
+          "sujato_excerpt": "Then Sakka, lord of gods, addressed his chariot handler Mātali, ‘Come, dear Mātali, harness the chariot with a thousand thoroughbreds. Then go to King Nimi and say, “Great king, this chariot has been sent for you by Sakka, lord of gods. Mount the heavenly chariot, great king, without wavering!”’ ‘Ye"
+        },
+        {
+          "passage_id": "mn94:8",
+          "reasons": [
+            "severe_underlength_ratio_lt_0_15",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 486,
+          "translation_chars": 50,
+          "length_ratio": 0.1029,
+          "translation_excerpt": "'Just now, Brahmin, you said: `We understand thus:",
+          "pali_excerpt": "“Idāneva kho pana te, brāhmaṇa, bhāsitaṁ: ‘mayaṁ evaṁ ājānāma—ambho samaṇa, natthi dhammiko paribbajo, evaṁ me ettha hoti. Tañca kho bhavantarūpānaṁ vā adassanā, yo vā panettha dhammo’”ti. “Addhā mesā, bho udena, sānuggahā vācā bhāsitā. ‘Atthi dhammiko paribbajo’—evaṁ me ettha hoti. Evañca pana maṁ ",
+          "sujato_excerpt": "“Just now I understood you to say: ‘My ascetic, there is no such thing as a principled renunciate life; that’s what I think. Yet I have not seen honorable ones such as yourself, or a relevant teaching.” “Well, I obviously had my reasons for saying that, master Udena. But there is such a thing as a p"
+        },
+        {
+          "passage_id": "sn12.12:4",
+          "reasons": [
+            "short_under_30_review",
+            "severe_underlength_ratio_lt_0_15"
+          ],
+          "retry_recommended": true,
+          "source_chars": 370,
+          "translation_chars": 25,
+          "length_ratio": 0.0676,
+          "translation_excerpt": "Venerable sir, who feels?",
+          "pali_excerpt": "“Ko nu kho, bhante, vedayatī”ti? “No kallo pañho”ti bhagavā avoca: “‘vedayatī’ti ahaṁ na vadāmi. ‘Vedayatī’ti cāhaṁ vadeyyaṁ, tatrassa kallo pañho: ‘ko nu kho, bhante, vedayatī’ti? Evañcāhaṁ na vadāmi. Evaṁ maṁ avadantaṁ yo evaṁ puccheyya: ‘kiṁpaccayā nu kho, bhante, vedanā’ti, esa kallo pañho. Tatr",
+          "sujato_excerpt": "“But sir, who feels?” “That’s not a cogent question,” said the Buddha. “I don’t speak of one who feels. If I were to speak of one who feels, then it would be cogent to ask who feels. But I don’t speak like that. Hence it would be cogent to ask: ‘What is a requirement for feeling?’ And a cogent answe"
+        },
+        {
+          "passage_id": "sn12.12:5",
+          "reasons": [
+            "short_under_30_review",
+            "severe_underlength_ratio_lt_0_15"
+          ],
+          "retry_recommended": true,
+          "source_chars": 362,
+          "translation_chars": 26,
+          "length_ratio": 0.0718,
+          "translation_excerpt": "Venerable sir, who craves?",
+          "pali_excerpt": "“Ko nu kho, bhante, tasatī”ti? “No kallo pañho”ti bhagavā avoca: “‘tasatī’ti ahaṁ na vadāmi. ‘Tasatī’ti cāhaṁ vadeyyaṁ, tatrassa kallo pañho: ‘ko nu kho, bhante, tasatī’ti? Evañcāhaṁ na vadāmi. Evaṁ maṁ avadantaṁ yo evaṁ puccheyya: ‘kiṁpaccayā nu kho, bhante, taṇhā’ti, esa kallo pañho. Tatra kallaṁ ",
+          "sujato_excerpt": "“But sir, who craves?” “That’s not a cogent question,” said the Buddha. “I don’t speak of one who craves. If I were to speak of one who craves, then it would be cogent to ask who craves. But I don’t speak like that. Hence it would be cogent to ask: ‘What is a requirement for craving?’ And a cogent a"
+        },
+        {
+          "passage_id": "sn12.12:6",
+          "reasons": [
+            "short_under_30_review",
+            "severe_underlength_ratio_lt_0_15"
+          ],
+          "retry_recommended": true,
+          "source_chars": 435,
+          "translation_chars": 26,
+          "length_ratio": 0.0598,
+          "translation_excerpt": "Venerable sir, who clings?",
+          "pali_excerpt": "“Ko nu kho, bhante, upādiyatī”ti? “No kallo pañho”ti bhagavā avoca: “‘upādiyatī’ti ahaṁ na vadāmi. ‘Upādiyatī’ti cāhaṁ vadeyyaṁ, tatrassa kallo pañho: ‘ko nu kho, bhante, upādiyatī’ti? Evañcāhaṁ na vadāmi. Evaṁ maṁ avadantaṁ yo evaṁ puccheyya: ‘kiṁpaccayā nu kho, bhante, upādānan’ti, esa kallo pañho",
+          "sujato_excerpt": "“But sir, who grasps?” “That’s not a cogent question,” said the Buddha. “I don’t speak of one who grasps. If I were to speak of one who grasps, then it would be cogent to ask who grasps. But I don’t speak like that. Hence it would be cogent to ask: ‘What is a requirement for grasping?’ And a cogent "
+        },
+        {
+          "passage_id": "sn12.46:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 234,
+          "translation_chars": 83,
+          "length_ratio": 0.3547,
+          "translation_excerpt": "At Sāvatthī. Then a certain brahmin approached the Blessed One ... and said to him:",
+          "pali_excerpt": "Sāvatthiyaṁ viharati. Atha kho aññataro brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so brāhmaṇo bhagavantaṁ etadavoca:",
+          "sujato_excerpt": "At Sāvatthī. Then a certain brahmin went up to the Buddha, and exchanged greetings with him. When the greetings and polite conversation were over, he sat down to one side and said to the Buddha:"
+        },
+        {
+          "passage_id": "sn20.6:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 410,
+          "translation_chars": 181,
+          "length_ratio": 0.4415,
+          "translation_excerpt": "At Sāvatthī. 'Suppose, monks, four strong-armed archers, well-trained, with skilled hands, practiced in archery, were standing in the four directions. Then a man would come and say:",
+          "pali_excerpt": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, cattāro daḷhadhammā dhanuggahā susikkhitā katahatthā katūpāsanā catuddisā ṭhitā assu. Atha puriso āgaccheyya: ‘ahaṁ imesaṁ catunnaṁ daḷhadhammānaṁ dhanuggahānaṁ susikkhitānaṁ katahatthānaṁ katūpāsanānaṁ catuddisā kaṇḍe khitte appatiṭṭhite pathaviyaṁ gahe",
+          "sujato_excerpt": "At Sāvatthī. “Mendicants, suppose there were four well-trained expert archers with strong bows standing in the four quarters. And a man came along and thought, ‘When these four well-trained expert archers shoot arrows in four quarters, I’ll catch them before they reach the ground, and then I’ll brin"
+        },
+        {
+          "passage_id": "sn21.1:2",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review",
+            "probable_truncation_unclosed_quote_or_colon",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 676,
+          "translation_chars": 110,
+          "length_ratio": 0.1627,
+          "translation_excerpt": "Venerable Mahāmoggallāna said this: 'Here, friend, while I was alone in seclusion, a thought arose in my mind:",
+          "pali_excerpt": "Āyasmā mahāmoggallāno etadavoca: “idha mayhaṁ, āvuso, rahogatassa paṭisallīnassa evaṁ cetaso parivitakko udapādi: ‘ariyo tuṇhībhāvo, ariyo tuṇhībhāvoti vuccati. Katamo nu kho ariyo tuṇhībhāvo’ti? Tassa mayhaṁ āvuso, etadahosi: ‘idha bhikkhu vitakkavicārānaṁ vūpasamā ajjhattaṁ sampasādanaṁ cetaso eko",
+          "sujato_excerpt": "Venerable Mahāmoggallāna said this: “Just now, reverends, as I was in private retreat this thought came to mind: ‘They speak of this thing called “noble silence”. What then is this noble silence?’ It occurred to me: ‘As the placing of the mind and keeping it connected are stilled, a mendicant enters"
+        },
+        {
+          "passage_id": "sn23.1:2",
+          "reasons": [
+            "severe_underlength_ratio_lt_0_15"
+          ],
+          "retry_recommended": true,
+          "source_chars": 634,
+          "translation_chars": 86,
+          "length_ratio": 0.1356,
+          "translation_excerpt": "'Mara, Mara,' it is said, venerable sir. To what extent, venerable sir, is there Mara?",
+          "pali_excerpt": "“‘Māro, māro’ti, bhante, vuccati. Kittāvatā nu kho, bhante, māro”ti? “Rūpe kho, rādha, sati māro vā assa māretā vā yo vā pana mīyati. Tasmātiha tvaṁ, rādha, rūpaṁ māroti passa, māretāti passa, mīyatīti passa, rogoti passa, gaṇḍoti passa, sallanti passa, aghanti passa, aghabhūtanti passa. Ye naṁ evaṁ",
+          "sujato_excerpt": "“Sir, they speak of this thing called ‘Māra’. How is Māra defined?” “When there is form, Rādha, there would be Māra, or the murderer, or the murdered. So you should see form as Māra, the murderer, the murdered, the diseased, the boil, the dart, the gloom, the gloominess. Those who see it like this s"
+        },
+        {
+          "passage_id": "sn24.6:1",
+          "reasons": [
+            "severe_underlength_ratio_lt_0_15",
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 905,
+          "translation_chars": 104,
+          "length_ratio": 0.1149,
+          "translation_excerpt": "At Sāvatthī. 'Monks, when what exists, by clinging to what, by adhering to what, does such a view arise:",
+          "pali_excerpt": "Sāvatthinidānaṁ. “Kismiṁ nu kho, bhikkhave, sati, kiṁ upādāya, kiṁ abhinivissa evaṁ diṭṭhi uppajjati: ‘karoto kārayato chindato chedāpayato pacato pācāpayato socato socāpayato kilamato kilamāpayato phandato phandāpayato pāṇamatipātayato adinnaṁ ādiyato sandhiṁ chindato nillopaṁ harato ekāgārikaṁ kar",
+          "sujato_excerpt": "At Sāvatthī. “Mendicants, when what exists, because of grasping what and insisting on what, does the view arise: ‘The one who acts does nothing wrong when they punish, mutilate, torture, aggrieve, oppress, intimidate, or when they encourage others to do the same. Nothing bad is done when they kill, "
+        },
+        {
+          "passage_id": "sn35.130:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 931,
+          "translation_chars": 321,
+          "length_ratio": 0.3448,
+          "translation_excerpt": "At one time, Venerable Mahākaccāna was staying in the Avanti country, on Mount Papāta in Kuraraghara. Then the householder Hāliddikāni approached Venerable Mahākaccāna ... and sat to one side. Seated to one side, the householder Hāliddikāni said to Venerable Mahākaccāna: 'Venerable sir, this was said by the Blessed One:",
+          "pali_excerpt": "Ekaṁ samayaṁ āyasmā mahākaccāno avantīsu viharati kuraraghare papāte pabbate. Atha kho hāliddikāni gahapati yenāyasmā mahākaccāno tenupasaṅkami …pe… ekamantaṁ nisinno kho hāliddikāni gahapati āyasmantaṁ mahākaccānaṁ etadavoca: “vuttamidaṁ, bhante, bhagavatā: ‘dhātunānattaṁ paṭicca uppajjati phassanā",
+          "sujato_excerpt": "At one time Venerable Mahākaccāna was staying in the land of the Avantis near Kuraraghara on Steep Mountain. Then the householder Hāliddikāni went up to Venerable Mahākaccāna … and asked him, “Sir, this was said by the Buddha: ‘Diversity of elements gives rise to diversity of contacts, and diversity"
+        },
+        {
+          "passage_id": "an3.53:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 337,
+          "translation_chars": 214,
+          "length_ratio": 0.635,
+          "translation_excerpt": "Then a certain brahmin approached the Blessed One. Having approached, he exchanged friendly greetings with the Blessed One …pe… Sitting to one side, that brahmin said to the Blessed One: 'Master Gotama, it is said:",
+          "pali_excerpt": "Atha kho aññataro brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi …pe… ekamantaṁ nisinno kho so brāhmaṇo bhagavantaṁ etadavoca: “‘sandiṭṭhiko dhammo sandiṭṭhiko dhammo’ti, bho gotama, vuccati. Kittāvatā nu kho, bho gotama, sandiṭṭhiko dhammo hoti akāliko ehipassiko opane",
+          "sujato_excerpt": "Then a brahmin went up to the Buddha, and exchanged greetings with him. Seated to one side he said to the Buddha: “Worthy Gotama, they speak of ‘a teaching apparent in the present life’. In what way is the teaching apparent in the present life, immediately effective, inviting inspection, relevant, s"
+        },
+        {
+          "passage_id": "an8.12:27",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 822,
+          "translation_chars": 438,
+          "length_ratio": 0.5328,
+          "translation_excerpt": "'For a long time, Sīha, your family has been a wellspring for the Nigaṇṭhas, so you should consider giving almsfood to them when they come.' 'Venerable sir, I am even more pleased and satisfied with the Blessed One because he says to me: `For a long time, Sīha, your family has been a wellspring for the Nigaṇṭhas, so you should consider giving almsfood to them when they come.` I have heard, venerable sir: `The ascetic Gotama says this:",
+          "pali_excerpt": "“Dīgharattaṁ kho te, sīha, nigaṇṭhānaṁ opānabhūtaṁ kulaṁ, yena nesaṁ upagatānaṁ piṇḍakaṁ dātabbaṁ maññeyyāsī”ti. “Imināpāhaṁ, bhante, bhagavato bhiyyoso mattāya attamano abhiraddho, yaṁ maṁ bhagavā evamāha: ‘dīgharattaṁ kho te, sīha, nigaṇṭhānaṁ opānabhūtaṁ kulaṁ, yena nesaṁ upagatānaṁ piṇḍakaṁ dāta",
+          "sujato_excerpt": "“For a long time now, Sīha, your family has been a well-spring of support for the Jain ascetics. You should consider giving to them when they come.” “Now I’m even more delighted and satisfied with the Buddha, since he tells me to consider giving to the Jain ascetics when they come. Sir, I have heard"
+        },
+        {
+          "passage_id": "dn29:35",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 496,
+          "translation_chars": 230,
+          "length_ratio": 0.4637,
+          "translation_excerpt": "Therein, Cunda, as to those ascetics and brahmins who hold such a doctrine and view: 'The self and the world are eternal; this alone is true, anything else is false.' I approach them and say: 'Is it true, friends, that you assert:",
+          "pali_excerpt": "Tatra, cunda, ye te samaṇabrāhmaṇā evaṁvādino evaṁdiṭṭhino: ‘sassato attā ca loko ca, idameva saccaṁ moghamaññan’ti. Tyāhaṁ upasaṅkamitvā evaṁ vadāmi: ‘atthi nu kho idaṁ, āvuso, vuccati: “sassato attā ca loko cā”’ti? Yañca kho te evamāhaṁsu: ‘idameva saccaṁ moghamaññan’ti. Taṁ tesaṁ nānujānāmi. Taṁ ",
+          "sujato_excerpt": "Regarding this, I go up to the ascetics and brahmins whose view is that the self and the cosmos are eternal, and say, ‘Reverends, is this what you say, “The self and the cosmos are eternal”?’ But when they say, ‘Yes! This is the only truth, anything else is futile,’ I don’t grant that. Why is that? "
+        },
+        {
+          "passage_id": "dn29:39",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 845,
+          "translation_chars": 434,
+          "length_ratio": 0.5136,
+          "translation_excerpt": "Therein, Cunda, as to those ascetics and brahmins who hold such a doctrine and view: 'The self is immaterial ... both material and immaterial ... neither material nor immaterial ... percipient ... non-percipient ... neither percipient nor non-percipient ... the self is annihilated, destroyed, and does not exist after death; this alone is true, anything else is false.' I approach them and say: 'Is it true, friends, that you assert:",
+          "pali_excerpt": "Tatra, cunda, ye te samaṇabrāhmaṇā evaṁvādino evaṁdiṭṭhino: ‘arūpī attā hoti … rūpī ca arūpī ca attā hoti … nevarūpīnārūpī attā hoti … saññī attā hoti … asaññī attā hoti … nevasaññīnāsaññī attā hoti … attā ucchijjati vinassati na hoti paraṁ maraṇā, idameva saccaṁ moghamaññan’ti. Tyāhaṁ upasaṅkamitvā",
+          "sujato_excerpt": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above. And in each case, I don’t grant that. Why is that? Because there are beings who have different opinions on this topic. I don’t see any such expositions that are equal to my own, still less superio"
+        },
+        {
+          "passage_id": "dn30:1.22",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 386,
+          "translation_chars": 242,
+          "length_ratio": 0.6269,
+          "translation_excerpt": "The characteristic of antelope-like calves: 'Monks, in a previous life, a former existence, a former abode, when the Tathāgata was formerly a human being, he was a diligent teacher of a craft, or a science, or conduct, or an action, thinking:",
+          "pali_excerpt": "11. Eṇijaṅghalakkhaṇaṁ “Yampi, bhikkhave, tathāgato purimaṁ jātiṁ purimaṁ bhavaṁ purimaṁ niketaṁ pubbe manussabhūto samāno sakkaccaṁ vācetā ahosi sippaṁ vā vijjaṁ vā caraṇaṁ vā kammaṁ vā: ‘kintime khippaṁ vijāneyyuṁ, khippaṁ paṭipajjeyyuṁ, na ciraṁ kilisseyyun’”ti. So tassa kammassa kaṭattā …pe… so ",
+          "sujato_excerpt": "11. Antelope Calves “Mendicants, in some past lives the Realized One was reborn as a human being. He was a thorough teacher of a profession, a branch of knowledge, conduct, or action, thinking: ‘How might they quickly learn and practice, without getting exhausted?’ Due to performing those deeds he w"
+        },
+        {
+          "passage_id": "mn28:24",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 790,
+          "translation_chars": 390,
+          "length_ratio": 0.4937,
+          "translation_excerpt": "And if, friends, others treat that monk with unwanted, disagreeable, unpleasant contacts: with blows of the hand, with clods, with sticks, with knives. He understands thus: 'This body has such a nature that blows of the hand come upon it, blows of clods come upon it, blows of sticks come upon it, blows of knives come upon it. And this was said by the Blessed One in the Simile of the Saw:",
+          "pali_excerpt": "Tañce, āvuso, bhikkhuṁ pare aniṭṭhehi akantehi amanāpehi samudācaranti, pāṇisamphassenapi leḍḍusamphassenapi daṇḍasamphassenapi satthasamphassenapi. So evaṁ pajānāti ‘tathābhūto kho ayaṁ kāyo yathābhūtasmiṁ kāye pāṇisamphassāpi kamanti, leḍḍusamphassāpi kamanti, daṇḍasamphassāpi kamanti, satthasamph",
+          "sujato_excerpt": "Others might treat that mendicant with disliking, loathing, and detestation, striking them with fists, stones, sticks, and swords. They understand: ‘This body is such that fists, stones, sticks, and swords strike it. But the Buddha has said in the Advice on the Simile of the Saw: “Even if low-down b"
+        },
+        {
+          "passage_id": "mn28:9",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 790,
+          "translation_chars": 430,
+          "length_ratio": 0.5443,
+          "translation_excerpt": "If, friends, others treat that bhikkhu with undesirable, disagreeable, and unpleasant things—with contact by hand, with contact by clod, with contact by stick, with contact by knife. He understands thus: 'This body is of such a nature that in this body contact by hand can occur, contact by clod can occur, contact by stick can occur, contact by knife can occur. But this has been said by the Blessed One in the Simile of the Saw:",
+          "pali_excerpt": "Tañce, āvuso, bhikkhuṁ pare aniṭṭhehi akantehi amanāpehi samudācaranti—pāṇisamphassenapi leḍḍusamphassenapi daṇḍasamphassenapi satthasamphassenapi. So evaṁ pajānāti: ‘tathābhūto kho ayaṁ kāyo yathābhūtasmiṁ kāye pāṇisamphassāpi kamanti, leḍḍusamphassāpi kamanti, daṇḍasamphassāpi kamanti, satthasamph",
+          "sujato_excerpt": "Others might treat that mendicant with disliking, loathing, and detestation, striking them with fists, stones, sticks, and swords. They understand: ‘This body is such that fists, stones, sticks, and swords strike it. But the Buddha has said in the Advice on the Simile of the Saw: “Even if low-down b"
+        },
+        {
+          "passage_id": "mn45:4",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 3036,
+          "translation_chars": 1452,
+          "length_ratio": 0.4783,
+          "translation_excerpt": "Suppose, monks, in the last month of the hot season a maluva creeper pod were to burst. Then, monks, that maluva seed might fall at the foot of a certain sal tree. Then, monks, the deity dwelling in that sal tree would become afraid, agitated, and terrified. Then, monks, the friends, companions, relatives, and kin of the deity dwelling in that sal tree—deities of the parks, deities of the forests, deities of the trees, and deities dwelling in medicinal herbs, grasses, and forest plants—having ga",
+          "pali_excerpt": "Seyyathāpi, bhikkhave, gimhānaṁ pacchime māse māluvāsipāṭikā phaleyya. Atha kho taṁ, bhikkhave, māluvābījaṁ aññatarasmiṁ sālamūle nipateyya. Atha kho, bhikkhave, yā tasmiṁ sāle adhivatthā devatā sā bhītā saṁviggā santāsaṁ āpajjeyya. Atha kho, bhikkhave, tasmiṁ sāle adhivatthāya devatāya mittāmaccā ñ",
+          "sujato_excerpt": "Suppose that in the last month of summer a camel’s foot creeper pod were to burst open and a seed were to fall at the root of a sal tree. Then the deity haunting that sal tree would become apprehensive and nervous. But their friends and colleagues, relatives and kin—deities of the parks, forests, tr"
+        },
+        {
+          "passage_id": "mn56:3",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 1681,
+          "translation_chars": 362,
+          "length_ratio": 0.2153,
+          "translation_excerpt": "When this was said, Dīghatapassī the Jain took a low seat and sat to one side. As Dīghatapassī the Jain was sitting to one side, the Blessed One said to him: 'Tapassī, how many actions does the Jain Nāṭaputta prescribe for the performance of evil action, for the occurrence of evil action?' 'Friend Gotama, it is not the custom of the Jain Nāṭaputta to prescribe",
+          "pali_excerpt": "Evaṁ vutte, dīghatapassī nigaṇṭho aññataraṁ nīcaṁ āsanaṁ gahetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho dīghatapassiṁ nigaṇṭhaṁ bhagavā etadavoca: “kati pana, tapassi, nigaṇṭho nāṭaputto kammāni paññapeti pāpassa kammassa kiriyāya pāpassa kammassa pavattiyā”ti? “Na kho, āvuso gotama, āciṇṇaṁ nigaṇ",
+          "sujato_excerpt": "When he said this, Dīgha Tapassī took a low seat and sat to one side. The Buddha said to him, “Tapassī, how many kinds of deed does the Jain ascetic of the Ñātika clan describe for performing bad deeds?” “Reverend Gotama, the Jain Ñātika doesn’t usually speak in terms of ‘deeds’. He usually speaks i"
+        },
+        {
+          "passage_id": "mn56:4",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 1524,
+          "translation_chars": 251,
+          "length_ratio": 0.1647,
+          "translation_excerpt": "When this was said, Dīghatapassī the Jain said to the Blessed One: 'But, friend Gotama, how many rods do you prescribe for the performance of evil action, for the occurrence of evil action?' 'Tapassī, it is not the custom of the Tathāgata to prescribe",
+          "pali_excerpt": "Evaṁ vutte, dīghatapassī nigaṇṭho bhagavantaṁ etadavoca: “tvaṁ panāvuso gotama, kati daṇḍāni paññapesi pāpassa kammassa kiriyāya pāpassa kammassa pavattiyā”ti? “Na kho, tapassi, āciṇṇaṁ tathāgatassa ‘daṇḍaṁ, daṇḍan’ti paññapetuṁ; ‘kammaṁ, kamman’ti kho, tapassi, āciṇṇaṁ tathāgatassa paññapetun”ti? “",
+          "sujato_excerpt": "When this was said, Dīgha Tapassī said to the Buddha, “But Reverend Gotama, how many kinds of rod do you describe for performing bad deeds?” “Tapassī, the Realized One doesn’t usually speak in terms of ‘rods’. He usually speaks in terms of ‘deeds’.” “Then how many kinds of deed do you describe for p"
+        },
+        {
+          "passage_id": "mn61:8",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 263,
+          "translation_chars": 59,
+          "length_ratio": 0.2243,
+          "translation_excerpt": "What do you think, Rāhula, what is the purpose of a mirror?",
+          "pali_excerpt": "Taṁ kiṁ maññasi, rāhula, kimatthiyo ādāso”ti? “Paccavekkhaṇattho, bhante”ti. “Evameva kho, rāhula, paccavekkhitvā paccavekkhitvā kāyena kammaṁ kattabbaṁ, paccavekkhitvā paccavekkhitvā vācāya kammaṁ kattabbaṁ, paccavekkhitvā paccavekkhitvā manasā kammaṁ kattabbaṁ.",
+          "sujato_excerpt": "What do you think, Rāhula? What is the purpose of a mirror?” “It’s for checking your reflection, sir.” “In the same way, deeds of body, speech, and mind should be done only after repeated checking."
+        },
+        {
+          "passage_id": "mn65:32",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 708,
+          "translation_chars": 135,
+          "length_ratio": 0.1907,
+          "translation_excerpt": "You were few, Bhaddāli, at that time when I taught you the discourse on the simile of the thoroughbred colt. Do you remember, Bhaddāli?",
+          "pali_excerpt": "Appakā kho tumhe, bhaddāli, tena samayena ahuvattha yadā vo ahaṁ ājānīyasusūpamaṁ dhammapariyāyaṁ desesiṁ. Taṁ sarasi bhaddālī”ti? “No hetaṁ, bhante”. “Tatra, bhaddāli, kaṁ hetuṁ paccesī”ti? “So hi nūnāhaṁ, bhante, dīgharattaṁ satthusāsane sikkhāya aparipūrakārī ahosin”ti. “Na kho, bhaddāli, eseva h",
+          "sujato_excerpt": "There were only a few of you there at the time when I taught the exposition on the simile of the thoroughbred colt. Do you remember that, Bhaddāli?” “No, sir.” “What do you believe the reason for that is?” “Sir, it’s surely because for a long time now I haven’t fulfilled the training according to th"
+        },
+        {
+          "passage_id": "mn76:31",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 357,
+          "translation_chars": 218,
+          "length_ratio": 0.6106,
+          "translation_excerpt": "Here, Sandaka, a wise person reflects thus: 'This revered teacher is dull and confused. Because of his dullness and confusion, when asked a question on this or that, he resorts to verbal equivocation, to eel-wriggling:",
+          "pali_excerpt": "Tatra, sandaka, viññū puriso iti paṭisañcikkhati: ‘ayaṁ kho bhavaṁ satthā mando momūho. So mandattā momūhattā tattha tattha pañhaṁ puṭṭho samāno vācāvikkhepaṁ āpajjati amarāvikkhepaṁ—evantipi me no, tathātipi me no, aññathātipi me no, notipi me no, no notipi me no’ti. So ‘anassāsikaṁ idaṁ brahmacari",
+          "sujato_excerpt": "A sensible person reflects on this matter in this way: ‘This teacher is dull and stupid. Because of that, whenever they’re asked a question, they resort to verbal flip-flops and endless flip-flops: “I don’t say it’s like this. I don’t say it’s like that. I don’t say it’s otherwise. I don’t say it’s "
+        },
+        {
+          "passage_id": "mn92:15",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 493,
+          "translation_chars": 269,
+          "length_ratio": 0.5456,
+          "translation_excerpt": "Then the brahmin Sela thought: 'The ascetic Gotama is endowed with the thirty-two marks of a great man completely, not incompletely; but I do not know whether he is a Buddha or not. However, I have heard from elderly and aged brahmins, the teachers of teachers, saying:",
+          "pali_excerpt": "Atha kho selassa brāhmaṇassa etadahosi: “samannāgato kho samaṇo gotamo dvattiṁsamahāpurisalakkhaṇehi paripuṇṇehi, no aparipuṇṇehi; no ca kho naṁ jānāmi buddho vā no vā. Sutaṁ kho pana metaṁ brāhmaṇānaṁ vuddhānaṁ mahallakānaṁ ācariyapācariyānaṁ bhāsamānānaṁ: ‘ye te bhavanti arahanto sammāsambuddhā te",
+          "sujato_excerpt": "Then Sela thought, “The ascetic Gotama possesses the thirty-two marks completely, lacking none. But I don’t know whether or not he is an awakened one. I have heard that brahmins of the past who were elderly and senior, the tutors of tutors, said, ‘Those who are perfected ones, fully awakened Buddhas"
+        },
+        {
+          "passage_id": "sn12.12:3",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 371,
+          "translation_chars": 94,
+          "length_ratio": 0.2534,
+          "translation_excerpt": "'Who, sir, makes contact?' 'That is not a valid question,' the Blessed One said. 'I do not say",
+          "pali_excerpt": "“Ko nu kho, bhante, phusatī”ti? “No kallo pañho”ti bhagavā avoca: “‘phusatī’ti ahaṁ na vadāmi. ‘Phusatī’ti cāhaṁ vadeyyaṁ, tatrassa kallo pañho: ‘ko nu kho, bhante, phusatī’ti? Evañcāhaṁ na vadāmi. Evaṁ maṁ avadantaṁ yo evaṁ puccheyya: ‘kiṁpaccayā nu kho, bhante, phasso’ti, esa kallo pañho. Tatra ka",
+          "sujato_excerpt": "“But sir, who contacts?” “That’s not a cogent question,” said the Buddha. “I don’t speak of one who contacts. If I were to speak of one who contacts, then it would be cogent to ask who contacts. But I don’t speak like that. Hence it would be cogent to ask: ‘What is a requirement for contact?’ And a "
+        },
+        {
+          "passage_id": "sn12.47:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 178,
+          "translation_chars": 87,
+          "length_ratio": 0.4888,
+          "translation_excerpt": "At Sāvatthī. Then the brahmin Jāṇussoṇi approached the Blessed One ... and said to him:",
+          "pali_excerpt": "Sāvatthiyaṁ viharati. Atha kho jāṇussoṇi brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ …pe… ekamantaṁ nisinno kho jāṇussoṇi brāhmaṇo bhagavantaṁ etadavoca:",
+          "sujato_excerpt": "At Sāvatthī. Then the brahmin Jānussoṇi went up to the Buddha, and exchanged greetings with him. Seated to one side he said to the Buddha:"
+        },
+        {
+          "passage_id": "sn4.25:25",
+          "reasons": [
+            "moderate_overlength_ratio_gt_3_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 111,
+          "translation_chars": 433,
+          "length_ratio": 3.9009,
+          "translation_excerpt": "'Fools! You try to pierce a mountain with a lotus stalk, to dig up a mountain with your nails, to chew iron with your teeth. As if, having placed a rock on your head, you seek a footing in the abyss; as if, having struck your chest against a stump, you come from Gotama disappointed.' They came blazing, Craving and Discontent and Lust; but the Teacher dispelled them there, like the wind a fallen tuft of cotton.' The third chapter.",
+          "pali_excerpt": "“Daddallamānā āgañchuṁ, taṇhā ca aratī ragā; Tā tattha panudī satthā, tūlaṁ bhaṭṭhaṁva māluto”ti. Tatiyo vaggo.",
+          "sujato_excerpt": "They came dazzling—Craving, Malignancy, and Lust. But the Teacher brushed them off right there, like the gale, a fallen tuft."
+        },
+        {
+          "passage_id": "sn51.10:5",
+          "reasons": [
+            "moderate_underlength_ratio_lt_0_30_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 627,
+          "translation_chars": 172,
+          "length_ratio": 0.2743,
+          "translation_excerpt": "For a second time the Blessed One … for a third time the Blessed One addressed Venerable Ānanda: 'Ānanda, Vesālī is delightful … for an eon or for the remainder of an eon.'",
+          "pali_excerpt": "Dutiyampi kho bhagavā …pe… tatiyampi kho bhagavā āyasmantaṁ ānandaṁ āmantesi: “ramaṇīyā, ānanda, vesālī, ramaṇīyaṁ udenaṁ cetiyaṁ, ramaṇīyaṁ gotamakaṁ cetiyaṁ, ramaṇīyaṁ sattambaṁ cetiyaṁ, ramaṇīyaṁ bahuputtaṁ cetiyaṁ, ramaṇīyaṁ sārandadaṁ cetiyaṁ, ramaṇīyaṁ cāpālaṁ cetiyaṁ. Yassa kassaci, ānanda, c",
+          "sujato_excerpt": "For a second time … and for a third time, the Buddha said to Ānanda: “Ānanda, Vesālī is lovely. And the Udena, Gotamaka, Seven Maidens, Many Sons, Sārandada, and Cāpāla Shrines are all lovely. Whoever has developed and cultivated the four bases of psychic power—made them a vehicle and a basis, kept "
+        }
+      ]
+    },
+    "qwen": {
+      "file": "qwen-qwen3.6-plus_reasoning-none.json",
+      "translations": 15493,
+      "failures": 0,
+      "completed": 15493,
+      "missing": 0,
+      "anomaly_count": 8,
+      "retry_recommended_count": 2,
+      "reason_counts": {
+        "possible_truncation_unclosed_quote_or_colon_review": 6,
+        "garble_or_artifact_marker": 2
+      },
+      "retry_recommended_passage_ids": [
+        "dn29:19",
+        "dn29:20"
+      ],
+      "anomalies": [
+        {
+          "passage_id": "dn29:19",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 554,
+          "translation_chars": 655,
+          "length_ratio": 1.1823,
+          "translation_excerpt": "Furthermore, Cunda, if a fellow monk were to speak on the Dhamma in the Saṅgha, and it should occur to you: ‘This venerable one grasps the meaning incorrectly but expresses the phrasing correctly,’ then he should neither be approved nor disapproved. Without approving or disapproving, he should be addressed thus: ‘Friend, which is more appropriate for these phrases, this meaning or that meaning?’ If he should say: ‘Friend, this meaning is more appropriate for these phrases, namely that one,’ then",
+          "pali_excerpt": "Aparopi ce, cunda, sabrahmacārī saṅghe dhammaṁ bhāseyya. Tatra ce tumhākaṁ evamassa: ‘ayaṁ kho āyasmā atthañhi kho micchā gaṇhāti byañjanāni sammā ropetī’ti. Tassa neva abhinanditabbaṁ na paṭikkositabbaṁ, anabhinanditvā appaṭikkositvā so evamassa vacanīyo: ‘imesaṁ nu kho, āvuso, byañjanānaṁ ayaṁ vā ",
+          "sujato_excerpt": "Suppose another spiritual companion were to recite the teaching in the Saṅgha. Now, you might think, ‘This venerable misconstrues the meaning but gets the phrasing right.’ You should neither approve nor reject them, but say, ‘Reverend, if this is the phrasing, the meaning may be either this or that:"
+        },
+        {
+          "passage_id": "dn29:20",
+          "reasons": [
+            "garble_or_artifact_marker"
+          ],
+          "retry_recommended": true,
+          "source_chars": 579,
+          "translation_chars": 664,
+          "length_ratio": 1.1468,
+          "translation_excerpt": "Furthermore, Cunda, if a fellow monk were to speak on the Dhamma in the Saṅgha, and it should occur to you: ‘This venerable one grasps the meaning correctly but expresses the phrasing incorrectly,’ then he should neither be approved nor disapproved. Without approving or disapproving, he should be addressed thus: ‘Friend, which phrasing is more appropriate for this meaning, these phrases or those phrases?’ If he should say: ‘Friend, these phrases are more appropriate for this meaning, namely thos",
+          "pali_excerpt": "Aparopi ce, cunda, sabrahmacārī saṅghe dhammaṁ bhāseyya. Tatra ce tumhākaṁ evamassa: ‘ayaṁ kho āyasmā atthañhi kho sammā gaṇhāti byañjanāni micchā ropetī’ti. Tassa neva abhinanditabbaṁ na paṭikkositabbaṁ; anabhinanditvā appaṭikkositvā so evamassa vacanīyo: ‘imassa nu kho, āvuso, atthassa imāni vā by",
+          "sujato_excerpt": "Suppose another spiritual companion were to recite the teaching in the Saṅgha. Now, you might think, ‘This venerable construes the meaning correctly but mistakes the phrasing.’ You should neither approve nor reject them, but say, ‘Reverend, if this is the meaning, the phrasing may be either this or "
+        },
+        {
+          "passage_id": "an10.22:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 167,
+          "translation_chars": 108,
+          "length_ratio": 0.6467,
+          "translation_excerpt": "Then Venerable Ānanda went to the Blessed One, bowed, sat down to one side, and the Blessed One said to him:",
+          "pali_excerpt": "Atha kho āyasmā ānando yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho āyasmantaṁ ānandaṁ bhagavā etadavoca:",
+          "sujato_excerpt": "Then Venerable Ānanda went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:"
+        },
+        {
+          "passage_id": "an10.82:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 167,
+          "translation_chars": 101,
+          "length_ratio": 0.6048,
+          "translation_excerpt": "Then Venerable Ānanda went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:",
+          "pali_excerpt": "Atha kho āyasmā ānando yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho āyasmantaṁ ānandaṁ bhagavā etadavoca:",
+          "sujato_excerpt": "Then Venerable Ānanda went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:"
+        },
+        {
+          "passage_id": "an11.18:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 173,
+          "translation_chars": 94,
+          "length_ratio": 0.5434,
+          "translation_excerpt": "Then several mendicants went to the Blessed One, bowed, sat down to one side, and said to him:",
+          "pali_excerpt": "Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdiṁsu. Ekamantaṁ nisinnā kho te bhikkhū bhagavantaṁ etadavocuṁ:",
+          "sujato_excerpt": "And then several mendicants went up to the Buddha, bowed, sat down to one side, and said to him:"
+        },
+        {
+          "passage_id": "an3.99:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 328,
+          "translation_chars": 206,
+          "length_ratio": 0.628,
+          "translation_excerpt": "“Mendicants, whether a cloth is new, middle-aged, or old, it is ill-colored, unpleasant to touch, and not very valuable. They use an old cloth for wiping the oil-press, or they throw it on the rubbish heap.",
+          "pali_excerpt": "“Navopi, bhikkhave, potthako dubbaṇṇo ca hoti dukkhasamphasso ca appaggho ca; majjhimopi, bhikkhave, potthako dubbaṇṇo ca hoti dukkhasamphasso ca appaggho ca; jiṇṇopi, bhikkhave, potthako dubbaṇṇo ca hoti dukkhasamphasso ca appaggho ca. Jiṇṇampi, bhikkhave, potthakaṁ ukkhaliparimajjanaṁ vā karonti s",
+          "sujato_excerpt": "“Jute canvas is ugly, unpleasant to touch, and worthless whether it’s new, worn in, or worn out. They use worn out jute canvas for scrubbing cauldrons, or else they just throw it away on the rubbish heap."
+        },
+        {
+          "passage_id": "sn46.54:3",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 1186,
+          "translation_chars": 744,
+          "length_ratio": 0.6273,
+          "translation_excerpt": "“Reverends, the ascetic Gotama teaches his disciples this: ‘Come, mendicants, give up the five hindrances, corruptions of the mind that weaken wisdom. Meditate spreading a heart full of love to one direction, and likewise to the second, third, and fourth. In the same way above, below, across, everywhere, all around, spread a heart full of love to the whole world—abundant, expansive, limitless, free of enmity and ill will. Meditate spreading a heart full of compassion … sympathetic joy … equanimi",
+          "pali_excerpt": "“Samaṇo, āvuso, gotamo sāvakānaṁ evaṁ dhammaṁ deseti: ‘etha tumhe, bhikkhave, pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharatha, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ; iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lo",
+          "sujato_excerpt": "“Reverends, the ascetic Gotama teaches his disciples like this: ‘Come, mendicants, give up these five hindrances, corruptions of the heart that weaken wisdom, and meditate spreading a heart full of love to one direction, and to the second, and to the third, and to the fourth. In the same way above, "
+        },
+        {
+          "passage_id": "sn48.19:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 165,
+          "translation_chars": 100,
+          "length_ratio": 0.6061,
+          "translation_excerpt": "Then a certain mendicant went up to the Buddha, bowed, sat down to one side, and said to the Buddha:",
+          "pali_excerpt": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca:",
+          "sujato_excerpt": "Then a mendicant went up to the Buddha, bowed, sat down to one side, and said to him:"
+        }
+      ]
+    },
+    "grok": {
+      "file": "x-ai-grok-4.3_reasoning-none.json",
+      "translations": 15482,
+      "failures": 11,
+      "completed": 15493,
+      "missing": 0,
+      "anomaly_count": 24,
+      "retry_recommended_count": 13,
+      "reason_counts": {
+        "moderate_overlength_ratio_gt_3_review": 4,
+        "possible_truncation_unclosed_quote_or_colon_review": 8,
+        "severe_overlength_ratio_gt_4": 1,
+        "source_copy_failure": 11
+      },
+      "retry_recommended_passage_ids": [
+        "an10.83:3",
+        "an8.11:10",
+        "an8.11:8",
+        "an8.11:9",
+        "dn1:2.25",
+        "dn21:2.4",
+        "dn33:3.3",
+        "dn5:7",
+        "sn45.8:1",
+        "sn46.130:1",
+        "sn5.3:1",
+        "sn5.4:1",
+        "snp1.2:3"
+      ],
+      "anomalies": [
+        {
+          "passage_id": "an10.83:3",
+          "reasons": [
+            "severe_overlength_ratio_gt_4"
+          ],
+          "retry_recommended": true,
+          "source_chars": 804,
+          "translation_chars": 3236,
+          "length_ratio": 4.0249,
+          "translation_excerpt": "'Puṇṇiya, when a mendicant is faithful and approaches, but doesn't attend closely, the Realized One doesn't feel inspired to teach the Dhamma. When a mendicant is faithful, approaches, and attends closely, the Realized One feels inspired to teach the Dhamma. When a mendicant is faithful, approaches, attends closely, but doesn't ask questions, the Realized One doesn't feel inspired to teach the Dhamma. When a mendicant is faithful, approaches, attends closely, and asks questions, the Realized One",
+          "pali_excerpt": "Saddho ca, puṇṇiya, bhikkhu hoti upasaṅkamitā ca, no ca payirupāsitā …pe… payirupāsitā ca, no ca paripucchitā … paripucchitā ca, no ca ohitasoto dhammaṁ suṇāti … ohitasoto ca dhammaṁ suṇāti, no ca sutvā dhammaṁ dhāreti … sutvā ca dhammaṁ dhāreti, no ca dhātānaṁ dhammānaṁ atthaṁ upaparikkhati … dhātā",
+          "sujato_excerpt": "When a mendicant has faith and approaches, but doesn’t pay homage … they pay homage, but don’t ask questions … they ask questions, but don’t actively listen to the teaching … they actively listen to the teaching, but don’t remember the teaching they’ve heard … they remember the teaching they’ve hear"
+        },
+        {
+          "passage_id": "an8.11:10",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Apagabbho bhavaṁ gotamo ti. Atthi khvesa, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: apagabbho samaṇo gotamo ti. Yassa kho, brāhmaṇa, āyatiṁ gabbhaseyyā punabbhavābhinibbatti pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā, tamahaṁ apagabbho ti vadāmi. Tathāgatassa kho, brāhmaṇa, āyatiṁ gabbhaseyyā punabbhavābhinibbatti pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā. Ayaṁ kho, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamā",
+          "pali_excerpt": "“Apagabbho bhavaṁ gotamo”ti. “Atthi khvesa, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: ‘apagabbho samaṇo gotamo’ti. Yassa kho, brāhmaṇa, āyatiṁ gabbhaseyyā punabbhavābhinibbatti pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā, tamahaṁ ‘apagabbho’ti vadāmi.",
+          "sujato_excerpt": "“Worthy Gotama is immature.” “There is, brahmin, a sense in which you could rightly say that I’m immature. I say that an immature person is someone who has given up future wombs and regeneration into a new state of existence. They’ve cut them off at the root, made them like a palm stump, obliterated"
+        },
+        {
+          "passage_id": "an8.11:8",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Venayiko bhavaṁ gotamo ti. Atthi khvesa, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: 'venayiko samaṇo gotamo' ti. Ahañhi, brāhmaṇa, vinayāya dhammaṁ desemi rāgassa dosassa mohassa; anekavihitānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ vinayāya dhammaṁ desemi. Ayaṁ kho, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: 'venayiko samaṇo gotamo' ti, no ca kho yaṁ tvaṁ sandhāya vadesī ti.",
+          "pali_excerpt": "“Venayiko bhavaṁ gotamo”ti. “Atthi khvesa, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: ‘venayiko samaṇo gotamo’ti. Ahañhi, brāhmaṇa, vinayāya dhammaṁ desemi rāgassa dosassa mohassa; anekavihitānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ vinayāya dhammaṁ desemi. Ayaṁ kho, brāhmaṇa, pariyāy",
+          "sujato_excerpt": "“Worthy Gotama is an exterminator.” “There is, brahmin, a sense in which you could rightly say that I’m an exterminator. For I teach the extermination of greed, hate, and delusion, and the many kinds of unskillful things. In this sense you could rightly say that I’m an exterminator. But that’s not w"
+        },
+        {
+          "passage_id": "an8.11:9",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Tapassī bhavaṁ gotamo ti. Atthi khvesa, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: tapassī samaṇo gotamo ti. Tapanīyāhaṁ, brāhmaṇa, pāpake akusale dhamme vadāmi kāyaduccaritaṁ vacīduccaritaṁ manoduccaritaṁ. Yassa kho, brāhmaṇa, tapanīyā pāpakā akusalā dhammā pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā, tamahaṁ tapassī ti vadāmi. Tathāgatassa kho, brāhmaṇa, tapanīyā pāpakā akusalā dhammā pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppā",
+          "pali_excerpt": "“Tapassī bhavaṁ gotamo”ti. “Atthi khvesa, brāhmaṇa, pariyāyo, yena maṁ pariyāyena sammā vadamāno vadeyya: ‘tapassī samaṇo gotamo’ti. Tapanīyāhaṁ, brāhmaṇa, pāpake akusale dhamme vadāmi kāyaduccaritaṁ vacīduccaritaṁ manoduccaritaṁ. Yassa kho, brāhmaṇa, tapanīyā pāpakā akusalā dhammā pahīnā ucchinnamū",
+          "sujato_excerpt": "“Worthy Gotama is a mortifier.” “There is, brahmin, a sense in which you could rightly say that I’m a mortifier. For I say that bad conduct by way of body, speech, and mind should be mortified. I say that a mortifier is someone who has given up unskillful qualities that should be mortified. They’ve "
+        },
+        {
+          "passage_id": "dn1:2.25",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": true,
+          "source_chars": 1197,
+          "translation_chars": 383,
+          "length_ratio": 0.32,
+          "translation_excerpt": "And on what, good sirs, do those ascetics and brahmins who are eel-wrigglers rely and depend when, being asked such and such a question, they resort to verbal wriggling and eel-wriggling? Here, bhikkhus, some ascetic or brahmin does not know as it really is: 'This is wholesome,' does not know as it really is: 'This is unwholesome.' It occurs to him: 'I do not know as it really is:",
+          "pali_excerpt": "Dutiye ca bhonto samaṇabrāhmaṇā kimāgamma kimārabbha amarāvikkhepikā tattha tattha pañhaṁ puṭṭhā samānā vācāvikkhepaṁ āpajjanti amarāvikkhepaṁ? Idha, bhikkhave, ekacco samaṇo vā brāhmaṇo vā ‘idaṁ kusalan’ti yathābhūtaṁ nappajānāti, ‘idaṁ akusalan’ti yathābhūtaṁ nappajānāti. Tassa evaṁ hoti: ‘ahaṁ kh",
+          "sujato_excerpt": "And what is the second ground on which they rely? It’s when some ascetic or brahmin doesn’t truly understand what is skillful and what is unskillful. They think: ‘I don’t truly understand what is skillful and what is unskillful. If I were to declare that something was skillful or unskillful I might "
+        },
+        {
+          "passage_id": "dn21:2.4",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "2.3. Pātimokkhasaṁvara Itiha sakko devānamindo bhagavato bhāsitaṁ abhinanditvā anumoditvā bhagavantaṁ uttari pañhaṁ apucchi: `Kathaṁ paṭipanno pana, mārisa, bhikkhu pātimokkhasaṁvarāya paṭipanno hotī`ti? `Kāyasamācārampāhaṁ, devānaminda, duvidhena vadāmi—sevitabbampi, asevitabbampi. Vacīsamācārampāhaṁ, devānaminda, duvidhena vadāmi—sevitabbampi, asevitabbampi. Pariyesanaṁpāhaṁ, devānaminda, duvidhena vadāmi—sevitabbampi, asevitabbampi. Kāyasamācārampāhaṁ, devānaminda, duvidhena vadāmi sevitabbam",
+          "pali_excerpt": "2.3. Pātimokkhasaṁvara Itiha sakko devānamindo bhagavato bhāsitaṁ abhinanditvā anumoditvā bhagavantaṁ uttari pañhaṁ apucchi: “Kathaṁ paṭipanno pana, mārisa, bhikkhu pātimokkhasaṁvarāya paṭipanno hotī”ti? “Kāyasamācārampāhaṁ, devānaminda, duvidhena vadāmi—sevitabbampi, asevitabbampi. Vacīsamācārampāh",
+          "sujato_excerpt": "2.3. Restraint in the Monastic Code And then Sakka asked another question: “But good fellow, how does a mendicant practice for restraint in the monastic code?” “Lord of gods, I say that there are two kinds of bodily behavior: that which you should cultivate, and that which you should not cultivate. "
+        },
+        {
+          "passage_id": "dn33:3.3",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "10. Dasaka Atthi kho, āvuso, tena bhagavatā jānatā passatā arahatā sammāsambuddhena dasa dhammā sammadakkhātā. Tattha sabbeheva saṅgāyitabbaṁ …pe… atthāya hitāya sukhāya devamanussānaṁ. Katame dasa? Dasa nāthakaraṇā dhammā. Idhāvuso, bhikkhu sīlavā hoti. Pātimokkhasaṁvarasaṁvuto viharati ācāragocarasampanno, aṇumattesu vajjesu bhayadassāvī samādāya sikkhati sikkhāpadesu. Yaṁpāvuso, bhikkhu sīlavā hoti, pātimokkhasaṁvarasaṁvuto viharati, ācāragocarasampanno, aṇumattesu vajjesu bhayadassāvī samādā",
+          "pali_excerpt": "10. Dasaka Atthi kho, āvuso, tena bhagavatā jānatā passatā arahatā sammāsambuddhena dasa dhammā sammadakkhātā. Tattha sabbeheva saṅgāyitabbaṁ …pe… atthāya hitāya sukhāya devamanussānaṁ. Katame dasa? Dasa nāthakaraṇā dhammā. Idhāvuso, bhikkhu sīlavā hoti. Pātimokkhasaṁvarasaṁvuto viharati ācāragocara",
+          "sujato_excerpt": "10. Tens There are teachings grouped by ten that have been rightly explained by the Buddha. You should all recite these in concert. What are the teachings grouped by ten? <em>Ten qualities that serve as protector:</em> Firstly, a mendicant is ethical, restrained in the monastic code, conducting them"
+        },
+        {
+          "passage_id": "dn5:7",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "3. Buddhaguṇakathā Evaṁ vutte, kūṭadanto brāhmaṇo te brāhmaṇe etadavoca: 'Tena hi, bho, mamapi suṇātha, yathā mayameva arahāma taṁ bhavantaṁ gotamaṁ dassanāya upasaṅkamituṁ, na tveva arahati so bhavaṁ gotamo amhākaṁ dassanāya upasaṅkamituṁ. Samaṇo khalu, bho, gotamo ubhato sujāto mātito ca pitito ca saṁsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena. Yampi, bho, samaṇo gotamo ubhato sujāto mātito ca pitito ca saṁsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakku",
+          "pali_excerpt": "3. Buddhaguṇakathā Evaṁ vutte, kūṭadanto brāhmaṇo te brāhmaṇe etadavoca: “Tena hi, bho, mamapi suṇātha, yathā mayameva arahāma taṁ bhavantaṁ gotamaṁ dassanāya upasaṅkamituṁ, na tveva arahati so bhavaṁ gotamo amhākaṁ dassanāya upasaṅkamituṁ. Samaṇo khalu, bho, gotamo ubhato sujāto mātito ca pitito ca",
+          "sujato_excerpt": "3. The Qualities of the Buddha When they had spoken, Kūṭadanta said to those brahmins: “Well then, gentlemen, listen to why it’s appropriate for me to go to see the ascetic Gotama, and it’s not appropriate for him to come to see me. He is well born on both his mother’s and father’s side, of pure des"
+        },
+        {
+          "passage_id": "sn45.8:1",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Sāvatthinidānaṁ. `Ariyaṁ vo, bhikkhave, aṭṭhaṅgikaṁ maggaṁ desessāmi vibhajissāmi. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī`ti. `Evaṁ, bhante`ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+          "pali_excerpt": "Sāvatthinidānaṁ. “Ariyaṁ vo, bhikkhave, aṭṭhaṅgikaṁ maggaṁ desessāmi vibhajissāmi. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+          "sujato_excerpt": "At Sāvatthī. “Mendicants, I will teach and analyze for you the noble eightfold path. Listen and apply your mind well, I will speak.” “Yes, sir,” they replied. The Buddha said this:"
+        },
+        {
+          "passage_id": "sn46.130:1",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Sāvatthinidānaṁ. `Pañcimāni, bhikkhave, uddhambhāgiyāni saṁyojanāni. Katamāni pañca? Rūparāgo, arūparāgo, māno, uddhaccaṁ, avijjā—imāni kho, bhikkhave, pañcuddhambhāgiyāni saṁyojanāni. Imesaṁ kho, bhikkhave, pañcannaṁ uddhambhāgiyānaṁ saṁyojanānaṁ abhiññāya pariññāya parikkhayāya pahānāya satta bojjhaṅgā bhāvetabbā. Katame satta? Idha, bhikkhave, bhikkhu satisambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ …pe… upekkhāsambojjhaṅgaṁ bhāveti rāgavinayapariyosān",
+          "pali_excerpt": "Sāvatthinidānaṁ. “Pañcimāni, bhikkhave, uddhambhāgiyāni saṁyojanāni. Katamāni pañca? Rūparāgo, arūparāgo, māno, uddhaccaṁ, avijjā—imāni kho, bhikkhave, pañcuddhambhāgiyāni saṁyojanāni. Imesaṁ kho, bhikkhave, pañcannaṁ uddhambhāgiyānaṁ saṁyojanānaṁ abhiññāya pariññāya parikkhayāya pahānāya satta bojj",
+          "sujato_excerpt": "At Sāvatthī. “Mendicants, there are five higher fetters. What five? Desire for rebirth in the realm of luminous form, desire for rebirth in the formless realm, conceit, restlessness, and ignorance. These are the five higher fetters. The seven awakening factors should be developed for the direct know"
+        },
+        {
+          "passage_id": "sn5.3:1",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Sāvatthinidānaṁ. Atha kho kisāgotamī bhikkhunī pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiṁ piṇḍāya pāvisi. Sāvatthiyaṁ piṇḍāya caritvā pacchābhattaṁ piṇḍapātapaṭikkantā yena andhavanaṁ tenupasaṅkami, upasaṅkamitvā divāvihārāya. Andhavanaṁ ajjhogāhetvā aññatarasmiṁ rukkhamūle divāvihāraṁ nisīdi. Atha kho māro pāpimā kisāgotamiyā bhikkhuniyā bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo samādhimhā cāvetukāmo yena kisāgotamī bhikkhunī tenupasaṅkami; upasaṅkamitvā kisāgotamiṁ bhikkhuniṁ gāt",
+          "pali_excerpt": "Sāvatthinidānaṁ. Atha kho kisāgotamī bhikkhunī pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiṁ piṇḍāya pāvisi. Sāvatthiyaṁ piṇḍāya caritvā pacchābhattaṁ piṇḍapātapaṭikkantā yena andhavanaṁ tenupasaṅkami, upasaṅkamitvā divāvihārāya. Andhavanaṁ ajjhogāhetvā aññatarasmiṁ rukkhamūle divāvihāraṁ ni",
+          "sujato_excerpt": "At Sāvatthī. Then the nun Kisāgotamī robed up in the morning and, taking her bowl and robe, entered Sāvatthī for alms. She wandered for alms in Sāvatthī. After the meal, on her return from almsround, she went to the Dark Forest for the day’s meditation, plunged deep into it, and sat at the root of a"
+        },
+        {
+          "passage_id": "sn5.4:1",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Sāvatthinidānaṁ. Atha kho vijayā bhikkhunī pubbaṇhasamayaṁ nivāsetvā …pe… aññatarasmiṁ rukkhamūle divāvihāraṁ nisīdi. Atha kho māro pāpimā vijayāya bhikkhuniyā bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo samādhimhā cāvetukāmo yena vijayā bhikkhunī tenupasaṅkami; upasaṅkamitvā vijayaṁ bhikkhuniṁ gāthāya ajjhabhāsi:",
+          "pali_excerpt": "Sāvatthinidānaṁ. Atha kho vijayā bhikkhunī pubbaṇhasamayaṁ nivāsetvā …pe… aññatarasmiṁ rukkhamūle divāvihāraṁ nisīdi. Atha kho māro pāpimā vijayāya bhikkhuniyā bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo samādhimhā cāvetukāmo yena vijayā bhikkhunī tenupasaṅkami; upasaṅkamitvā vijayaṁ bhikkhuniṁ gāt",
+          "sujato_excerpt": "At Sāvatthī. Then the nun Vijayā robed up in the morning … and sat at the root of a tree for the day’s meditation. Then Māra the Wicked, wanting to make the nun Vijayā feel fear, terror, and goosebumps, wanting to make her fall away from immersion, went up to her and addressed her in verse:"
+        },
+        {
+          "passage_id": "snp1.2:3",
+          "reasons": [
+            "source_copy_failure"
+          ],
+          "retry_recommended": true,
+          "translation_excerpt": "Andhakamakasā na vijjare, (iti dhaniyo gopo) Kacche rūḷhatiṇe caranti gāvo; Vuṭṭhimpi saheyyumāgataṁ, Atha ce patthayasī pavassa deva.",
+          "pali_excerpt": "“Andhakamakasā na vijjare, (iti dhaniyo gopo) Kacche rūḷhatiṇe caranti gāvo; Vuṭṭhimpi saheyyumāgataṁ, Atha ce patthayasī pavassa deva”.",
+          "sujato_excerpt": "“No gadflies or mosquitoes are found,” said Dhaniya, “cows graze on the lush meadow grass. They get by even when the rain comes: so rain forth, heavens, if you wish.”"
+        },
+        {
+          "passage_id": "an10.7:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 238,
+          "translation_chars": 124,
+          "length_ratio": 0.521,
+          "translation_excerpt": "Then Venerable Ānanda approached Venerable Sāriputta; and after exchanging pleasantries, he sat to one side and said to him:",
+          "pali_excerpt": "Atha kho āyasmā ānando yenāyasmā sāriputto tenupasaṅkami; upasaṅkamitvā āyasmatā sāriputtena saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā ānando āyasmantaṁ sāriputtaṁ etadavoca:",
+          "sujato_excerpt": "Then Venerable Ānanda went up to Venerable Sāriputta, and exchanged greetings with him. When the greetings and polite conversation were over, he sat down to one side and said to Sāriputta:"
+        },
+        {
+          "passage_id": "an10.82:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 167,
+          "translation_chars": 107,
+          "length_ratio": 0.6407,
+          "translation_excerpt": "Then Venerable Ānanda went up to the Blessed One, bowed, sat down to one side. The Blessed One said to him:",
+          "pali_excerpt": "Atha kho āyasmā ānando yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho āyasmantaṁ ānandaṁ bhagavā etadavoca:",
+          "sujato_excerpt": "Then Venerable Ānanda went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:"
+        },
+        {
+          "passage_id": "an11.16:2",
+          "reasons": [
+            "moderate_overlength_ratio_gt_3_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 304,
+          "translation_chars": 1144,
+          "length_ratio": 3.7632,
+          "translation_excerpt": "Then the householder Dasama of Aṭṭhakanagara, having completed that business in Pāṭaliputta, approached the venerable Ānanda at Vesālī in the village of Beluvā; having approached, he paid homage to the venerable Ānanda and sat down to one side. Sitting to one side, the householder Dasama of Aṭṭhakanagara said to the venerable Ānanda: `Is there, venerable Ānanda, a single thing well proclaimed by the Blessed One who knows and sees, the Arahant, the Perfectly Enlightened One, by means of which a b",
+          "pali_excerpt": "Atha kho dasamo gahapati aṭṭhakanāgaro yena kukkuṭārāmo yena aññataro bhikkhu tenupasaṅkami; upasaṅkamitvā taṁ bhikkhuṁ etadavoca: “kahaṁ nu kho, bhante, āyasmā ānando etarahi viharati? Dassanakāmā hi mayaṁ, bhante, āyasmantaṁ ānandan”ti. “Eso, gahapati, āyasmā ānando vesāliyaṁ viharati beluvagāmake",
+          "sujato_excerpt": "He went to the Chicken Monastery, approached a certain mendicant, and said to him, “Sir, where is Venerable Ānanda now staying? For I want to see him.” “Householder, Venerable Ānanda is staying near Vesālī in the little village of Beluva.”"
+        },
+        {
+          "passage_id": "an5.193:9",
+          "reasons": [
+            "moderate_overlength_ratio_gt_3_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 327,
+          "translation_chars": 999,
+          "length_ratio": 3.055,
+          "translation_excerpt": "Furthermore, brahmin, when one does not dwell with a mind beset by dullness and drowsiness, overcome by dullness and drowsiness, and knows and sees as it really is the escape from the arisen dullness and drowsiness, at that time one knows and sees one's own welfare as it really is, and the welfare of others, and the welfare of both, and the mantras not long studied come to mind, let alone those long studied. Suppose, brahmin, a bowl of water not covered with moss and algae. A person with good ey",
+          "pali_excerpt": "Puna caparaṁ, brāhmaṇa, yasmiṁ samaye na thinamiddhapariyuṭṭhitena cetasā viharati …pe… seyyathāpi, brāhmaṇa, udapatto na sevālapaṇakapariyonaddho. Tattha cakkhumā puriso sakaṁ mukhanimittaṁ paccavekkhamāno yathābhūtaṁ pajāneyya passeyya. Evamevaṁ kho, brāhmaṇa, yasmiṁ samaye na thinamiddhapariyuṭṭh",
+          "sujato_excerpt": "Furthermore, when your heart is not overcome and mired in dullness and drowsiness … Even hymns that are long-unpracticed spring to mind, let alone those that are practiced. Suppose there was a bowl of water that’s not overgrown with moss and aquatic plants. A person with clear eyes checking their ow"
+        },
+        {
+          "passage_id": "an8.73:2",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 333,
+          "translation_chars": 206,
+          "length_ratio": 0.6186,
+          "translation_excerpt": "When this was said, a certain monk said to the Blessed One: 'Venerable sir, I develop mindfulness of death.' 'But how, monk, do you develop mindfulness of death?' 'Here, venerable sir, it occurs to me thus:",
+          "pali_excerpt": "Evaṁ vutte, aññataro bhikkhu bhagavantaṁ etadavoca: “ahaṁ kho, bhante, bhāvemi maraṇassatin”ti. “Yathā kathaṁ pana tvaṁ, bhikkhu, bhāvesi maraṇassatin”ti? “Idha mayhaṁ, bhante, evaṁ hoti: ‘aho vatāhaṁ rattindivaṁ jīveyyaṁ, bhagavato sāsanaṁ manasi kareyyaṁ, bahu vata me kataṁ assā’ti. Evaṁ kho ahaṁ,",
+          "sujato_excerpt": "When he said this, one of the mendicants said to the Buddha, “Sir, I develop mindfulness of death.” “But mendicant, how do you develop it?” “In this case, sir, I think: ‘Oh, if I’d only live for another day and night, I’d focus on the Buddha’s instructions and I could really achieve a lot.’ That’s h"
+        },
+        {
+          "passage_id": "mn18:18",
+          "reasons": [
+            "moderate_overlength_ratio_gt_3_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 1014,
+          "translation_chars": 3774,
+          "length_ratio": 3.7219,
+          "translation_excerpt": "So, friend, when there is no eye and no form and no eye-consciousness, it is impossible that one will designate the designation of contact. When there is no designation of contact, it is impossible that one will designate the designation of feeling. When there is no designation of feeling, it is impossible that one will designate the designation of perception. When there is no designation of perception, it is impossible that one will designate the designation of thought. When there is no designa",
+          "pali_excerpt": "So vatāvuso, cakkhusmiṁ asati rūpe asati cakkhuviññāṇe asati phassapaññattiṁ paññāpessatīti—netaṁ ṭhānaṁ vijjati. Phassapaññattiyā asati vedanāpaññattiṁ paññāpessatīti—netaṁ ṭhānaṁ vijjati. Vedanāpaññattiyā asati saññāpaññattiṁ paññāpessatīti—netaṁ ṭhānaṁ vijjati. Saññāpaññattiyā asati vitakkapaññat",
+          "sujato_excerpt": "Where there is no eye, no sights, and no eye consciousness, it will not be possible to discover evidence of contact. Where there is no evidence of contact, it will not be possible to discover evidence of feeling. Where there is no evidence of feeling, it will not be possible to discover evidence of "
+        },
+        {
+          "passage_id": "sn11.1:2",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 928,
+          "translation_chars": 568,
+          "length_ratio": 0.6121,
+          "translation_excerpt": "`Bhikkhus, in the past the asuras attacked the gods. Then, bhikkhus, Sakka, lord of the gods, addressed the godling Suvīra: `These asuras, dear Suvīra, are attacking the gods. Go, dear Suvīra, and confront the asuras.` `So be it, venerable sir,` Suvīra the godling replied to Sakka, lord of the gods, and became negligent. A second time Sakka addressed Suvīra: `These asuras are attacking the gods. Go and confront them.` Again Suvīra became negligent. A third time Sakka addressed him likewise, and ",
+          "pali_excerpt": "“Bhūtapubbaṁ, bhikkhave, asurā deve abhiyaṁsu. Atha kho, bhikkhave, sakko devānamindo suvīraṁ devaputtaṁ āmantesi: ‘ete, tāta suvīra, asurā deve abhiyanti. Gaccha, tāta suvīra, asure paccuyyāhī’ti. ‘Evaṁ, bhaddantavā’ti kho, bhikkhave, suvīro devaputto sakkassa devānamindassa paṭissutvā pamādaṁ āpād",
+          "sujato_excerpt": "“Once upon a time, mendicants, the titans marched against the gods. Then Sakka, lord of gods, addressed the godling Suvīra, ‘Dear Suvīra, the titans march against the gods! Go, and march against the titans!’ ‘Yes, lord,’ replied Suvīra. But he fell into negligence. For a second time Sakka addressed "
+        },
+        {
+          "passage_id": "sn22.55:8",
+          "reasons": [
+            "moderate_overlength_ratio_gt_3_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 447,
+          "translation_chars": 1674,
+          "length_ratio": 3.745,
+          "translation_excerpt": "They understand form as it really is: 'Form is impermanent.' They understand feeling as it really is: 'Feeling is impermanent.' They understand perception as it really is: 'Perception is impermanent.' They understand formations as it really is: 'Formations are impermanent.' They understand consciousness as it really is: 'Consciousness is impermanent.' They understand form as it really is: 'Form is suffering.' They understand feeling as it really is: 'Feeling is suffering.' They understand percep",
+          "pali_excerpt": "So aniccaṁ rūpaṁ ‘aniccaṁ rūpan’ti yathābhūtaṁ pajānāti. Aniccaṁ vedanaṁ … aniccaṁ saññaṁ … anicce saṅkhāre … aniccaṁ viññāṇaṁ ‘aniccaṁ viññāṇan’ti yathābhūtaṁ pajānāti. Dukkhaṁ rūpaṁ …pe… dukkhaṁ viññāṇaṁ … anattaṁ rūpaṁ …pe… anattaṁ viññāṇaṁ … saṅkhataṁ rūpaṁ …pe… saṅkhataṁ viññāṇaṁ ‘saṅkhataṁ viñ",
+          "sujato_excerpt": "They truly understand form—which is impermanent—as impermanent. They truly understand feeling … perception … choices … consciousness—which is impermanent—as impermanent. They truly understand form … feeling … perception … choices … consciousness—which is suffering—as suffering. They truly understand"
+        },
+        {
+          "passage_id": "sn3.24:2",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 623,
+          "translation_chars": 375,
+          "length_ratio": 0.6019,
+          "translation_excerpt": "`What do you think, great king, if a battle were at hand, a conflict assembled, and then a well-trained noble youth came, skilled in arms, trained in the arts, practised, not timid, not frightened, not terrified, not fleeing; would you employ such a man, and would you have need of such a man?` `I would employ such a man, venerable sir, and I would have need of such a man.`",
+          "pali_excerpt": "“Taṁ kiṁ maññasi, mahārāja, idha tyassa yuddhaṁ paccupaṭṭhitaṁ saṅgāmo samupabyūḷho. Atha āgaccheyya khattiyakumāro susikkhito katahattho katayoggo katūpāsano abhīru acchambhī anutrāsī apalāyī. Bhareyyāsi taṁ purisaṁ, attho ca te tādisena purisenā”ti? “Bhareyyāhaṁ, bhante, taṁ purisaṁ, attho ca me t",
+          "sujato_excerpt": "“What do you think, great king? Suppose you were at war, ready to fight a battle. Then along comes an aristocrat youth who is trained, expert, fit, experienced. And he’s fearless, brave, bold, standing his ground. Would you employ such a man? Would he be of any use to you?” “Yes, sir, I would have a"
+        },
+        {
+          "passage_id": "sn48.19:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 165,
+          "translation_chars": 98,
+          "length_ratio": 0.5939,
+          "translation_excerpt": "Then a certain mendicant went up to the Blessed One, bowed, sat down to one side, and said to him:",
+          "pali_excerpt": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca:",
+          "sujato_excerpt": "Then a mendicant went up to the Buddha, bowed, sat down to one side, and said to him:"
+        },
+        {
+          "passage_id": "sn7.15:1",
+          "reasons": [
+            "possible_truncation_unclosed_quote_or_colon_review"
+          ],
+          "retry_recommended": false,
+          "source_chars": 903,
+          "translation_chars": 575,
+          "length_ratio": 0.6368,
+          "translation_excerpt": "At Savatthi. Now at that time a brahmin named Manatthaddha was dwelling in Savatthi. He did not pay homage to his mother, nor to his father, nor to his teacher, nor to his elder brother. Now at that time the Blessed One was teaching the Dhamma surrounded by a large assembly. Then it occurred to the brahmin Manatthaddha: `This ascetic Gotama is teaching the Dhamma surrounded by a large assembly. Suppose I were to approach the ascetic Gotama. If the ascetic Gotama addresses me, I too will address ",
+          "pali_excerpt": "Sāvatthinidānaṁ. Tena kho pana samayena mānatthaddho nāma brāhmaṇo sāvatthiyaṁ paṭivasati. So neva mātaraṁ abhivādeti, na pitaraṁ abhivādeti, na ācariyaṁ abhivādeti, na jeṭṭhabhātaraṁ abhivādeti. Tena kho pana samayena bhagavā mahatiyā parisāya parivuto dhammaṁ deseti. Atha kho mānatthaddhassa brāhm",
+          "sujato_excerpt": "At Sāvatthī. Now at that time a brahmin named Stuck-Up was residing in Sāvatthī. He didn’t bow to his mother or father, his tutor, or his oldest brother. Now, at that time the Buddha was teaching Dhamma, surrounded by a large assembly. Then Stuck-Up thought, “The ascetic Gotama is teaching Dhamma, s"
+        }
+      ]
+    }
+  }
+}

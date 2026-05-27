@@ -1,0 +1,45 @@
+{
+  "source_profile": "corpus_sampling/sujato_corpus_novelty_profile.json",
+  "final_filter_rules": [
+    "passage id does not end in :0; inherited from source profile",
+    "Pali and Sujato passage text are non-empty; inherited from source profile",
+    "at least 10 normalized Pali content-word tokens",
+    "all Pali segment ids in the passage have corresponding Sujato segment ids",
+    "0.5 <= Sujato/Pali character ratio <= 2.0"
+  ],
+  "profile_passages": 26165,
+  "final_passages": 15493,
+  "final_segments": 91474,
+  "retained_fraction_of_profile_passages": 0.5921268870628702,
+  "nonexclusive_rejection_counts": {
+    "incomplete_sujato_segments": 3755,
+    "sujato_pali_char_ratio_outside_0_5_to_2_0": 1775,
+    "under_10_content_tokens": 6416
+  },
+  "band_summary": {
+    "low": {
+      "passages": 5526,
+      "segments": 34838,
+      "pali_chars": 2812173,
+      "sujato_chars": 2846041,
+      "novelty_min": -7.811962528326052,
+      "novelty_max": -0.3853686513018033
+    },
+    "middle": {
+      "passages": 5697,
+      "segments": 32084,
+      "pali_chars": 2363188,
+      "sujato_chars": 2286894,
+      "novelty_min": -0.38529715788253116,
+      "novelty_max": 0.22940546751331783
+    },
+    "high": {
+      "passages": 4270,
+      "segments": 24552,
+      "pali_chars": 1302811,
+      "sujato_chars": 1360729,
+      "novelty_min": 0.22953389500828647,
+      "novelty_max": 3.295259744963625
+    }
+  }
+}

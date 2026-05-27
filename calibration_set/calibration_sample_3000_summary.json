@@ -1,0 +1,113 @@
+{
+  "created_at": "2026-05-19T10:15:37.007177",
+  "seed": 20260519,
+  "n_items": 3000,
+  "risk_formula": "z(source_novelty_index) + z(candidate_distance_to_peer_centroid) + z(source_candidate_distance); hard anomalies forced into top-ranked tail",
+  "stratum_definitions": {
+    "very_high": "Literal top 500 by risk ranking, with hard anomalies sorted first.",
+    "high": "Stratified random sample from remaining ranks after top 500 through top 20%.",
+    "upper_mid_20_40": "Stratified random sample from the 20-40% risk percentile range.",
+    "medium": "Stratified random sample from the 40-60% risk percentile range.",
+    "lower_mid_60_80": "Stratified random sample from the 60-80% risk percentile range.",
+    "low": "Stratified random sample from the bottom 20% risk percentile range."
+  },
+  "pool_sizes": {
+    "very_high": 500,
+    "high_pool": 8796,
+    "upper_mid_pool": 9296,
+    "medium_pool": 9296,
+    "lower_mid_pool": 9296,
+    "low_pool": 9295
+  },
+  "counts_by_stratum": {
+    "very_high": 500,
+    "high": 500,
+    "medium": 500,
+    "low": 500,
+    "upper_mid_20_40": 500,
+    "lower_mid_60_80": 500
+  },
+  "counts_by_model": {
+    "grok": 983,
+    "deepseek": 987,
+    "qwen": 1030
+  },
+  "counts_by_novelty_band": {
+    "low": 863,
+    "high": 1285,
+    "middle": 852
+  },
+  "counts_by_stratum_model": {
+    "high:deepseek": 168,
+    "high:grok": 167,
+    "high:qwen": 165,
+    "low:deepseek": 180,
+    "low:grok": 165,
+    "low:qwen": 155,
+    "lower_mid_60_80:deepseek": 168,
+    "lower_mid_60_80:grok": 167,
+    "lower_mid_60_80:qwen": 165,
+    "medium:deepseek": 168,
+    "medium:grok": 167,
+    "medium:qwen": 165,
+    "upper_mid_20_40:deepseek": 168,
+    "upper_mid_20_40:grok": 167,
+    "upper_mid_20_40:qwen": 165,
+    "very_high:deepseek": 135,
+    "very_high:grok": 150,
+    "very_high:qwen": 215
+  },
+  "counts_by_stratum_novelty_band": {
+    "high:high": 167,
+    "high:low": 167,
+    "high:middle": 166,
+    "low:high": 144,
+    "low:low": 187,
+    "low:middle": 169,
+    "lower_mid_60_80:high": 167,
+    "lower_mid_60_80:low": 167,
+    "lower_mid_60_80:middle": 166,
+    "medium:high": 167,
+    "medium:low": 167,
+    "medium:middle": 166,
+    "upper_mid_20_40:high": 167,
+    "upper_mid_20_40:low": 167,
+    "upper_mid_20_40:middle": 166,
+    "very_high:high": 473,
+    "very_high:low": 8,
+    "very_high:middle": 19
+  },
+  "hard_anomaly_items": [
+    {
+      "calibration_id": "CAL-0001",
+      "model": "grok",
+      "passage_id": "an8.11:10",
+      "failure_type": "source_copy_failure",
+      "risk_stratum": "very_high"
+    },
+    {
+      "calibration_id": "CAL-0002",
+      "model": "grok",
+      "passage_id": "dn21:2.4",
+      "failure_type": "source_copy_failure",
+      "risk_stratum": "very_high"
+    }
+  ],
+  "risk_rank_min": 1,
+  "risk_rank_max": 46350,
+  "risk_feature_stats": {
+    "source_novelty_index": {
+      "mean": -0.108435581052542,
+      "std": 0.6570129235905207
+    },
+    "candidate_distance_to_peer_centroid": {
+      "mean": 0.03406797694386369,
+      "std": 0.01974690557754432
+    },
+    "source_candidate_distance": {
+      "mean": 0.12675297466750737,
+      "std": 0.03504358486505345
+    }
+  },
+  "design_note": "The 3,000-item sample covers every risk region used for stratified full-corpus extrapolation: the top 500 risk-ranked items are fully labeled, and each remaining broad percentile band receives a 500-item stratified sample."
+}
